@@ -5,169 +5,157 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PortfolioPulse – Privacy Policy</title>
+    <link rel="icon" type="image/png" href="../assets/logo.png">
+    <link rel="apple-touch-icon" href="../assets/logo.png">
+    <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <style>
-        body {
-            font-family: 'Inter', sans-serif;
-            background: #0f0f0f;
-            color: #e0e0e0;
-            margin: 0;
-            padding: 0;
-        }
-
-        .wrapper {
-            max-width: 960px;
-            margin: 0 auto;
-            padding: 32px 20px 64px;
-            line-height: 1.7;
-        }
-
-        h1,
-        h2,
-        h3 {
-            color: #e5d5ff;
-        }
-
-        .card {
-            border: 1px solid rgba(187, 134, 252, 0.3);
-            border-radius: 16px;
-            padding: 24px;
-            margin-bottom: 24px;
-            background: rgba(255, 255, 255, 0.02);
-        }
-
-        .accent {
-            color: #9ef5d3;
-            font-weight: 600;
-        }
-
-        ol,
-        ul {
-            padding-left: 20px;
-        }
-
-        .feature-list {
-            list-style: none;
-            padding-left: 0;
-        }
-
-        .feature-list li::before {
-            content: "• ";
-            color: #BB86FC;
-            font-weight: bold;
-        }
-    </style>
+    <link rel="stylesheet" href="../assets/theme.css">
+    <script src="../assets/galaxy.js" defer></script>
 </head>
 
-<body>
-    <main class="wrapper">
-        <div style="margin-bottom: 20px;">
-            <a href="../index.html" style="text-decoration: none; font-weight: 600; color: #9ef5d3;">
-                &larr; Back to Home
-            </a>
-        </div>
-        <header>
-            <p class="accent">PortfolioPulse – Smart Investment Analyzer</p>
-            <h1>Privacy Policy</h1>
-            <p>Last updated: December 23, 2025</p>
-        </header>
+<body class="text-white">
+    <!-- Galaxy Background -->
+    <div class="galaxy-background" id="galaxy"></div>
 
-        <section class="card">
-            <h2>About PortfolioPulse</h2>
-            <p>
-                PortfolioPulse helps investors make informed decisions by analyzing diversified portfolios across global
-                markets. The app converts complex market data, news, and macroeconomic signals into structured,
-                actionable insights — delivered in a clean, mobile-friendly format.
-            </p>
-        </section>
+    <div class="container mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 py-12 md:py-16">
+        <main class="glass-morphism p-8 sm:p-10 rounded-2xl futuristic-border hover-glow">
+            <header class="mb-8 flex flex-col md:flex-row items-center gap-6">
+                <img src="../assets/portfolio_logo2.png" alt="PortfolioPulse Logo"
+                    class="h-20 w-20 md:h-24 md:w-24 object-cover rounded-2xl drop-shadow-[0_0_15px_rgba(139,92,246,0.5)] float-animation shrink-0">
+                <div class="text-center md:text-left w-full">
+                    <p class="text-violet-300 font-semibold">PortfolioPulse – Smart Investment Analyzer</p>
+                    <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-gradient mt-1">Privacy Policy</h1>
+                    <p class="text-cyan-400 mt-2">Last updated: December 23, 2025</p>
 
-        <section class="card">
-            <h2>What You Can Analyze</h2>
-            <ul class="feature-list">
-                <li>Stocks</li>
-                <li>ETFs</li>
-                <li>Mutual Funds</li>
-                <li>Crypto Assets</li>
-                <li>Gold & Commodities</li>
-            </ul>
-            <p>Users simply enter their portfolio allocation (totaling 100%), select their country or market, and
-                receive a comprehensive analytical report.</p>
-        </section>
+                    <div class="mt-6 flex flex-wrap gap-4 justify-center md:justify-start">
+                        <a href="../"
+                            class="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-6 py-3 bg-white/10 hover:bg-white/20 text-white rounded-xl shadow-lg border border-white/20 transition-all duration-300 transform hover:-translate-y-1">
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                                <path d="M20,11V13H8L13.5,18.5L12.08,19.92L4.16,12L12.08,4.08L13.5,5.5L8,11H20Z">
+                                </path>
+                            </svg>
+                            <span class="font-semibold">Back to Home</span>
+                        </a>
 
-        <section class="card">
-            <h2 id="data-protection">Data Protection & Privacy</h2>
-            <p class="accent">Privacy Commitment for PortfolioPulse Users</p>
-            <ol>
-                <li>
-                    <strong>No Sensitive Data Collection:</strong>
-                    We do not collect personal identifiers such as names, emails, phone numbers, or exact financial
-                    account details. The app is designed to function without requiring any personal information.
-                </li>
-                <li>
-                    <strong>On-Device Storage:</strong>
-                    All portfolio allocations (e.g., 20% in Gold, 80% in Stocks) and data entered by the user are saved
-                    exclusively on the user's device. We do not sync your portfolio data to our servers or maintain any
-                    central database of user portfolios.
-                </li>
-                <li>
-                    <strong>Real-Time Data Usage:</strong>
-                    To provide up-to-date market news and sentiment tracking, the app takes the user's selected country
-                    or market as input from a provided dropdown. This information is used to fetch real-time news and
-                    macro-economic signals from the internet.
-                </li>
-                <li>
-                    <strong>Data Discard Policy:</strong>
-                    Information used for real-time analysis is processed in-memory to generate your report. This data is
-                    not saved or stored after usage; it is discarded immediately once the analysis is complete.
-                </li>
-            </ol>
-        </section>
+                        <a href="../#portfolio_pulse"
+                            class="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-6 py-3 bg-white/5 hover:bg-white/15 text-cyan-300 rounded-xl shadow-lg border border-white/10 transition-all duration-300 transform hover:-translate-y-1">
+                            <span class="font-semibold">App Overview</span>
+                        </a>
+                    </div>
+                </div>
+            </header>
 
-        <section class="card">
-            <h2>Key Capabilities</h2>
-            <ul class="feature-list">
-                <li>Portfolio performance and risk assessment</li>
-                <li>Macro-economic impact analysis (interest rates, inflation, currency)</li>
-                <li>Market news and sentiment tracking with source links</li>
-                <li>Asset-level insights and benchmarking</li>
-                <li>SIP and allocation guidance</li>
-                <li>Rule-based exit and rebalance signals</li>
-            </ul>
-        </section>
+            <div class="space-y-6 text-gray-300 leading-relaxed">
+                <section
+                    class="p-6 bg-gradient-to-r from-violet-900/20 via-purple-900/20 to-fuchsia-900/20 rounded-xl border border-violet-500/20">
+                    <h2 class="text-xl font-semibold text-violet-300 mb-3">About PortfolioPulse</h2>
+                    <p>
+                        PortfolioPulse helps investors make informed decisions by analyzing diversified portfolios across
+                        global markets. The app converts complex market data, news, and macroeconomic signals into
+                        structured, actionable insights — delivered in a clean, mobile-friendly format.
+                    </p>
+                </section>
 
-        <section class="card">
-            <h2>User Responsibility</h2>
-            <p>
-                Users should <strong>double-check all information</strong> entered, including portfolio allocations and
-                market selections, to ensure the resulting analysis is accurate and relevant to their needs.
-            </p>
-        </section>
+                <section class="p-6 rounded-xl bg-black/30 border border-purple-500/20">
+                    <h2 class="text-xl font-semibold text-purple-300 mb-3">What You Can Analyze</h2>
+                    <ul class="list-disc list-inside space-y-2">
+                        <li>Stocks</li>
+                        <li>ETFs</li>
+                        <li>Mutual Funds</li>
+                        <li>Crypto Assets</li>
+                        <li>Gold &amp; Commodities</li>
+                    </ul>
+                    <p class="mt-3">Users simply enter their portfolio allocation (totaling 100%), select their country
+                        or market, and receive a comprehensive analytical report.</p>
+                </section>
 
-        <section class="card">
-            <h2>Designed for Serious Investors</h2>
-            <p>
-                PortfolioPulse focuses on long-term wealth building, capital preservation, and disciplined
-                decision-making. Outputs are concise, objective, and optimized for mobile consumption — no noise, no
-                hype.
-            </p>
-        </section>
+                <section class="p-6 rounded-xl bg-black/30 border border-purple-500/20"
+                    aria-labelledby="data-protection">
+                    <h2 id="data-protection" class="text-xl font-semibold text-purple-300 mb-3">Data Protection &amp;
+                        Privacy</h2>
+                    <p class="text-emerald-300 font-semibold mb-3">Privacy Commitment for PortfolioPulse Users</p>
+                    <ol class="list-decimal list-inside space-y-3">
+                        <li>
+                            <strong>No Sensitive Data Collection:</strong>
+                            We do not collect personal identifiers such as names, emails, phone numbers, or exact
+                            financial account details. The app is designed to function without requiring any personal
+                            information.
+                        </li>
+                        <li>
+                            <strong>On-Device Storage:</strong>
+                            All portfolio allocations (e.g., 20% in Gold, 80% in Stocks) and data entered by the user
+                            are saved exclusively on the user's device. We do not sync your portfolio data to our
+                            servers or maintain any central database of user portfolios.
+                        </li>
+                        <li>
+                            <strong>Real-Time Data Usage:</strong>
+                            To provide up-to-date market news and sentiment tracking, the app takes the user's selected
+                            country or market as input from a provided dropdown. This information is used to fetch
+                            real-time news and macro-economic signals from the internet.
+                        </li>
+                        <li>
+                            <strong>Data Discard Policy:</strong>
+                            Information used for real-time analysis is processed in-memory to generate your report. This
+                            data is not saved or stored after usage; it is discarded immediately once the analysis is
+                            complete.
+                        </li>
+                    </ol>
+                </section>
 
-        <section class="card" aria-labelledby="disclaimer">
-            <h2 id="disclaimer">Disclaimer</h2>
-            <p>
-                PortfolioPulse is an independent analysis tool and does not provide financial advice. All information is
-                for educational and informational purposes only. Users should consult licensed financial professionals
-                before making investment decisions.
-            </p>
-        </section>
+                <section class="p-6 rounded-xl bg-black/30 border border-purple-500/20">
+                    <h2 class="text-xl font-semibold text-purple-300 mb-3">Key Capabilities</h2>
+                    <ul class="list-disc list-inside space-y-2">
+                        <li>Portfolio performance and risk assessment</li>
+                        <li>Macro-economic impact analysis (interest rates, inflation, currency)</li>
+                        <li>Market news and sentiment tracking with source links</li>
+                        <li>Asset-level insights and benchmarking</li>
+                        <li>SIP and allocation guidance</li>
+                        <li>Rule-based exit and rebalance signals</li>
+                    </ul>
+                </section>
 
-        <section class="card" aria-labelledby="contact">
-            <h2 id="contact">Contact Information</h2>
-            <p><strong>Email:</strong> support@swiftwf.com</p>
-            <p><strong>Website:</strong> http://site.swiftwf.com/</p>
-            <p><strong>Address:</strong> Pakistan</p>
-        </section>
-    </main>
+                <section class="p-6 rounded-xl bg-black/30 border border-purple-500/20">
+                    <h2 class="text-xl font-semibold text-purple-300 mb-3">User Responsibility</h2>
+                    <p>
+                        Users should <strong>double-check all information</strong> entered, including portfolio
+                        allocations and market selections, to ensure the resulting analysis is accurate and relevant to
+                        their needs.
+                    </p>
+                </section>
+
+                <section class="p-6 rounded-xl bg-black/30 border border-purple-500/20">
+                    <h2 class="text-xl font-semibold text-purple-300 mb-3">Designed for Serious Investors</h2>
+                    <p>
+                        PortfolioPulse focuses on long-term wealth building, capital preservation, and disciplined
+                        decision-making. Outputs are concise, objective, and optimized for mobile consumption — no
+                        noise, no hype.
+                    </p>
+                </section>
+
+                <section class="p-6 bg-gradient-to-r from-amber-900/20 to-orange-900/20 rounded-xl border border-amber-500/20"
+                    aria-labelledby="disclaimer">
+                    <h2 id="disclaimer" class="text-xl font-semibold text-amber-300 mb-3">Disclaimer</h2>
+                    <p>
+                        PortfolioPulse is an independent analysis tool and does not provide financial advice. All
+                        information is for educational and informational purposes only. Users should consult licensed
+                        financial professionals before making investment decisions.
+                    </p>
+                </section>
+
+                <section class="p-6 bg-gradient-to-r from-blue-900/20 to-cyan-900/20 rounded-xl border border-cyan-500/20"
+                    aria-labelledby="contact">
+                    <h2 id="contact" class="text-xl font-semibold text-cyan-300 mb-3">Contact Information</h2>
+                    <p><strong>Email:</strong> <a href="mailto:support@swiftwf.com"
+                            class="text-cyan-400 hover:text-cyan-300 underline decoration-cyan-400/40 underline-offset-4">support@swiftwf.com</a>
+                    </p>
+                    <p><strong>Website:</strong> <a href="https://site.swiftwf.com/"
+                            class="text-cyan-400 hover:text-cyan-300 underline decoration-cyan-400/40 underline-offset-4">https://site.swiftwf.com/</a>
+                    </p>
+                    <p><strong>Address:</strong> Pakistan</p>
+                </section>
+            </div>
+        </main>
+    </div>
 </body>
 
 </html>

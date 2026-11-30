@@ -1,40 +1,93 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SwiftTales Studio - Terms of Service</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-body{margin:0;font-family:'Inter',sans-serif;background:linear-gradient(135deg,#0f0f0f,#1b2233);color:#e5e9ff;min-height:100vh}
-.wrapper{max-width:960px;margin:0 auto;padding:48px 20px 96px}
-h1,h2{color:#caa8ff}a{color:#caa8ff}
-.card{border-radius:18px;border:1px solid rgba(202,168,255,.2);background:rgba(8,10,20,.7);padding:28px 32px;margin-bottom:24px}
-ul{padding-left:20px;line-height:1.7}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SwiftTales Studio - Terms of Service</title>
+    <link rel="icon" type="image/png" href="../../assets/swifttales-icon.png">
+    <link rel="apple-touch-icon" href="../../assets/swifttales-icon.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/theme.css">
+    <script src="../../assets/galaxy.js" defer></script>
 </head>
-<body>
-<main class="wrapper">
-<div style="margin-bottom:24px"><a href="../" style="text-decoration:none;font-weight:600">&larr; Back to SwiftTales Studio</a></div>
-<header class="card"><p style="font-weight:600">SwiftTales Studio</p><h1>Terms of Service</h1><p>Effective date: 10 October 2026</p></header>
-<section class="card"><h2>1. Acceptance</h2>
-<p>By using this website or watching SwiftTales Studio content you agree to these terms.</p>
-</section>
-<section class="card"><h2>2. Content</h2>
-<p>All videos, characters, artwork and text are owned by SwiftTales Studio. Please do not copy or redistribute them without permission. Content is for entertainment and general inspiration.</p>
-</section>
-<section class="card"><h2>3. Third-party platforms</h2>
-<p>Our videos are hosted on YouTube (including the SwiftTales Urdu channel for Urdu-language stories), Facebook, Instagram and TikTok, and their own terms apply there, including the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
-</section>
-<section class="card"><h2>4. Liability</h2>
-<p>Content and this site are provided "as is" without warranties. SwiftTales Studio is not liable for any loss arising from their use.</p>
-</section>
-<section class="card"><h2>5. Changes</h2>
-<p>We may update these terms at any time by posting them on this page.</p>
-</section>
-<section class="card"><h2>6. Contact</h2>
-<p><a href="mailto:support@swiftwf.com">support@swiftwf.com</a> &middot; <a href="../privacy/">Privacy Policy</a></p>
-</section>
-</main>
+
+<body class="text-white">
+    <!-- Galaxy Background -->
+    <div class="galaxy-background" id="galaxy"></div>
+
+    <div class="container mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 py-12 md:py-16">
+        <main class="glass-morphism p-8 sm:p-10 rounded-2xl futuristic-border hover-glow">
+            <header class="mb-8 flex flex-col md:flex-row items-center gap-6">
+                <img src="../../assets/swifttales-icon.png" alt="SwiftTales Studio Logo"
+                    class="h-16 w-16 object-cover rounded-2xl drop-shadow-[0_0_15px_rgba(244,63,94,0.5)] float-animation shrink-0">
+                <div class="text-center md:text-left w-full">
+                    <p class="text-sm font-semibold text-rose-300 uppercase tracking-wider">SwiftTales Studio</p>
+                    <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-gradient mt-1">Terms of Service</h1>
+                    <p class="text-cyan-400 mt-2">Effective date: 10 October 2026</p>
+
+                    <div class="mt-6 flex flex-wrap gap-4 justify-center md:justify-start">
+                        <a href="../"
+                            class="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-6 py-3 bg-white/10 hover:bg-white/20 text-white rounded-xl shadow-lg border border-white/20 transition-all duration-300 transform hover:-translate-y-1">
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                                <path d="M20,11V13H8L13.5,18.5L12.08,19.92L4.16,12L12.08,4.08L13.5,5.5L8,11H20Z">
+                                </path>
+                            </svg>
+                            <span class="font-semibold">Back to SwiftTales Studio</span>
+                        </a>
+
+                        <a href="../../"
+                            class="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-6 py-3 bg-white/5 hover:bg-white/15 text-cyan-300 rounded-xl shadow-lg border border-white/10 transition-all duration-300 transform hover:-translate-y-1">
+                            <span class="font-semibold">Swift Workflow Home</span>
+                        </a>
+                    </div>
+                </div>
+            </header>
+
+            <div class="space-y-6 text-gray-300 leading-relaxed">
+                <section class="p-6 rounded-xl bg-black/30 border border-purple-500/20">
+                    <h2 class="text-xl font-semibold text-purple-300 mb-3">1. Acceptance</h2>
+                    <p>By using this website or watching SwiftTales Studio content you agree to these terms.</p>
+                </section>
+
+                <section class="p-6 rounded-xl bg-black/30 border border-purple-500/20">
+                    <h2 class="text-xl font-semibold text-purple-300 mb-3">2. Content</h2>
+                    <p>All videos, characters, artwork and text are owned by SwiftTales Studio. Please do not copy or
+                        redistribute them without permission. Content is for entertainment and general inspiration.</p>
+                </section>
+
+                <section class="p-6 rounded-xl bg-black/30 border border-purple-500/20">
+                    <h2 class="text-xl font-semibold text-purple-300 mb-3">3. Third-party platforms</h2>
+                    <p>Our videos are hosted on YouTube (including the SwiftTales Urdu channel for Urdu-language
+                        stories), Facebook, Instagram and TikTok, and their own terms apply there, including the <a
+                            href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer"
+                            class="text-cyan-400 hover:text-cyan-300 underline decoration-cyan-400/40 underline-offset-4">YouTube
+                            Terms of Service</a>.</p>
+                </section>
+
+                <section class="p-6 rounded-xl bg-black/30 border border-purple-500/20">
+                    <h2 class="text-xl font-semibold text-purple-300 mb-3">4. Liability</h2>
+                    <p>Content and this site are provided "as is" without warranties. SwiftTales Studio is not liable
+                        for any loss arising from their use.</p>
+                </section>
+
+                <section class="p-6 rounded-xl bg-black/30 border border-purple-500/20">
+                    <h2 class="text-xl font-semibold text-purple-300 mb-3">5. Changes</h2>
+                    <p>We may update these terms at any time by posting them on this page.</p>
+                </section>
+
+                <section class="p-6 rounded-xl bg-gradient-to-r from-blue-900/20 to-cyan-900/20 border border-cyan-500/20">
+                    <h2 class="text-xl font-semibold text-cyan-300 mb-3">6. Contact</h2>
+                    <p><a href="mailto:support@swiftwf.com"
+                            class="text-cyan-400 hover:text-cyan-300 underline decoration-cyan-400/40 underline-offset-4">support@swiftwf.com</a>
+                        &middot; <a href="../privacy/"
+                            class="text-cyan-400 hover:text-cyan-300 underline decoration-cyan-400/40 underline-offset-4">Privacy
+                            Policy</a></p>
+                </section>
+            </div>
+        </main>
+    </div>
 </body>
+
 </html>

@@ -5,156 +5,139 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Arithmetic Magic – Kid-Safe Math Learning Policy</title>
+    <link rel="icon" type="image/png" href="../assets/logo.png">
+    <link rel="apple-touch-icon" href="../assets/logo.png">
+    <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <style>
-        body {
-            margin: 0;
-            padding: 0;
-            font-family: 'Inter', sans-serif;
-            background: radial-gradient(circle at top, #1c1f3a, #090b14 65%);
-            color: #f2f6ff;
-        }
-
-        .wrapper {
-            max-width: 960px;
-            margin: 0 auto;
-            padding: 48px 20px 72px;
-        }
-
-        h1,
-        h2 {
-            color: #c9e2ff;
-        }
-
-        .card {
-            border-radius: 18px;
-            border: 1px solid rgba(119, 188, 255, 0.25);
-            background: rgba(255, 255, 255, 0.02);
-            padding: 24px 28px;
-            margin-bottom: 24px;
-        }
-
-        .accent {
-            color: #8ef1d1;
-            font-weight: 600;
-        }
-
-        ul,
-        ol {
-            padding-left: 20px;
-            line-height: 1.7;
-        }
-
-        .tabs-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 16px;
-        }
-
-        .tab-card {
-            border-radius: 16px;
-            padding: 20px;
-            background: rgba(255, 255, 255, 0.04);
-            border: 1px solid rgba(201, 226, 255, 0.2);
-        }
-    </style>
+    <link rel="stylesheet" href="../assets/theme.css">
+    <script src="../assets/galaxy.js" defer></script>
 </head>
 
-<body>
-    <main class="wrapper">
-        <div style="margin-bottom: 20px;">
-            <a href="../index.html" style="text-decoration: none; font-weight: 600; color: #8ef1d1;">
-                &larr; Back to Home
-            </a>
-        </div>
-        <header>
-            <p class="accent">Arithmetic Magic</p>
-            <h1>Kid-Safe Math Learning & Privacy Summary</h1>
-            <p>A comprehensive math learning app for children ages 4–9.</p>
-        </header>
+<body class="text-white">
+    <!-- Galaxy Background -->
+    <div class="galaxy-background" id="galaxy"></div>
 
-        <section class="card" aria-labelledby="promise">
-            <h2 id="promise">Our Promise</h2>
-            <p>
-                Arithmetic Magic is designed for young learners to master math concepts in a safe, offline environment.
-                The app never calls external APIs, never connects to the
-                internet, and never asks for personal details—no names, emails, logins, or analytics. Every progress
-                record and preference stays on the child’s device and
-                disappears when parents delete the app.
-            </p>
-        </section>
+    <div class="container mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 py-12 md:py-16">
+        <main class="glass-morphism p-8 sm:p-10 rounded-2xl futuristic-border hover-glow">
+            <header class="mb-8 flex flex-col md:flex-row items-center gap-6">
+                <img src="../assets/arithmetic.png" alt="Arithmetic Magic Logo"
+                    class="h-20 w-20 md:h-24 md:w-24 object-cover rounded-2xl drop-shadow-[0_0_15px_rgba(99,102,241,0.5)] float-animation shrink-0">
+                <div class="text-center md:text-left w-full">
+                    <p class="text-indigo-300 font-semibold">Arithmetic Magic</p>
+                    <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-gradient mt-1">Kid-Safe Math Learning
+                        &amp; Privacy Summary</h1>
+                    <p class="text-cyan-400 mt-2">A comprehensive math learning app for children ages 4–9.</p>
 
-        <section class="card" aria-labelledby="tabs">
-            <h2 id="tabs">Four Learning Sections</h2>
-            <div class="tabs-grid">
-                <div class="tab-card">
-                    <h3>1. Learn</h3>
-                    <p>Children choose from Addition, Subtraction, Multiplication, Division, or Exponentiation. They
-                        solve problems tailored to their level with voice guidance.</p>
+                    <div class="mt-6 flex flex-wrap gap-4 justify-center md:justify-start">
+                        <a href="../"
+                            class="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-6 py-3 bg-white/10 hover:bg-white/20 text-white rounded-xl shadow-lg border border-white/20 transition-all duration-300 transform hover:-translate-y-1">
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                                <path d="M20,11V13H8L13.5,18.5L12.08,19.92L4.16,12L12.08,4.08L13.5,5.5L8,11H20Z">
+                                </path>
+                            </svg>
+                            <span class="font-semibold">Back to Home</span>
+                        </a>
+
+                        <a href="../#arithmetic_magic"
+                            class="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-6 py-3 bg-white/5 hover:bg-white/15 text-cyan-300 rounded-xl shadow-lg border border-white/10 transition-all duration-300 transform hover:-translate-y-1">
+                            <span class="font-semibold">App Overview</span>
+                        </a>
+                    </div>
                 </div>
-                <div class="tab-card">
-                    <h3>2. Random</h3>
+            </header>
+
+            <div class="space-y-6 text-gray-300 leading-relaxed">
+                <section
+                    class="p-6 bg-gradient-to-r from-indigo-900/20 via-blue-900/20 to-purple-900/20 rounded-xl border border-indigo-500/20"
+                    aria-labelledby="promise">
+                    <h2 id="promise" class="text-xl font-semibold text-indigo-300 mb-3">Our Promise</h2>
                     <p>
-                        A mixed mode featuring random questions from all operations with a timer to challenge the
-                        learner. Difficulty adapts as the child progresses.
+                        Arithmetic Magic is designed for young learners to master math concepts in a safe, offline
+                        environment. The app never calls external APIs, never connects to the internet, and never asks
+                        for personal details—no names, emails, logins, or analytics. Every progress record and
+                        preference stays on the child’s device and disappears when parents delete the app.
                     </p>
-                </div>
-                <div class="tab-card">
-                    <h3>3. Manual</h3>
-                    <p>Visual guides explaining how to use the app, ensuring parents and kids can navigate easily.</p>
-                </div>
-                <div class="tab-card">
-                    <h3>4. Settings</h3>
-                    <p>Control difficulty levels, toggle success animations, enable/disable speech, and manage history.
+                </section>
+
+                <section class="p-6 rounded-xl bg-black/30 border border-purple-500/20" aria-labelledby="tabs">
+                    <h2 id="tabs" class="text-xl font-semibold text-purple-300 mb-4">Four Learning Sections</h2>
+                    <div class="grid gap-4 sm:grid-cols-2">
+                        <div class="p-4 rounded-xl border border-blue-500/20 bg-blue-900/10">
+                            <h3 class="text-lg font-semibold text-blue-300 mb-2">1. Learn</h3>
+                            <p>Children choose from Addition, Subtraction, Multiplication, Division, or Exponentiation.
+                                They solve problems tailored to their level with voice guidance.</p>
+                        </div>
+                        <div class="p-4 rounded-xl border border-pink-500/20 bg-pink-900/10">
+                            <h3 class="text-lg font-semibold text-pink-300 mb-2">2. Random</h3>
+                            <p>
+                                A mixed mode featuring random questions from all operations with a timer to challenge
+                                the learner. Difficulty adapts as the child progresses.
+                            </p>
+                        </div>
+                        <div class="p-4 rounded-xl border border-green-500/20 bg-green-900/10">
+                            <h3 class="text-lg font-semibold text-green-300 mb-2">3. Manual</h3>
+                            <p>Visual guides explaining how to use the app, ensuring parents and kids can navigate
+                                easily.</p>
+                        </div>
+                        <div class="p-4 rounded-xl border border-yellow-500/20 bg-yellow-900/10">
+                            <h3 class="text-lg font-semibold text-yellow-200 mb-2">4. Settings</h3>
+                            <p>Control difficulty levels, toggle success animations, enable/disable speech, and manage
+                                history.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="p-6 rounded-xl bg-black/30 border border-purple-500/20" aria-labelledby="gameplay">
+                    <h2 id="gameplay" class="text-xl font-semibold text-purple-300 mb-3">Interactive Play &amp; Speech
+                    </h2>
+                    <ul class="list-disc list-inside space-y-2">
+                        <li><strong>Interactive Problems:</strong> Kids see a math problem (e.g., 5 + 2) and choose
+                            from 4 options. Correct answers advance the level.</li>
+                        <li><strong>Voice Guidance:</strong> The app speaks the problem to the child, aiding
+                            understanding and engagement.</li>
+                        <li><strong>Help Feature:</strong> Stuck? A futuristic help button demonstrates how to solve the
+                            problem step-by-step.</li>
+                        <li><strong>Offline Play:</strong> Works perfectly without an internet connection on phones,
+                            tablets, and Chromebooks.</li>
+                    </ul>
+                </section>
+
+                <section class="p-6 rounded-xl bg-black/30 border border-purple-500/20" aria-labelledby="privacy">
+                    <h2 id="privacy" class="text-xl font-semibold text-purple-300 mb-3">Privacy at the Core</h2>
+                    <ul class="list-disc list-inside space-y-2">
+                        <li><strong>No accounts or identifiers:</strong> We never request names, photos, emails, or
+                            birthdates.</li>
+                        <li><strong>No network calls:</strong> Arithmetic Magic does not connect to servers, third-party
+                            APIs, ads, or analytics.</li>
+                        <li><strong>On-device only:</strong> Progress and settings live in local storage. Clearing the
+                            app or uninstalling it erases everything.</li>
+                        <li><strong>Safe Environment:</strong> A black-themed, distraction-free interface designed for
+                            focus.</li>
+                    </ul>
+                </section>
+
+                <section class="p-6 rounded-xl bg-black/30 border border-purple-500/20" aria-labelledby="controls">
+                    <h2 id="controls" class="text-xl font-semibold text-purple-300 mb-3">Family Controls</h2>
+                    <ol class="list-decimal list-inside space-y-2">
+                        <li>Open the <strong>Settings</strong> tab to manage difficulty levels and animations.</li>
+                        <li>Toggle speech on or off according to the learning environment.</li>
+                        <li>Delete history to reset progress and start fresh.</li>
+                    </ol>
+                    <p class="text-emerald-300 font-semibold mt-3">Your child's data never leaves the device, giving you
+                        complete peace of mind.</p>
+                </section>
+
+                <section class="p-6 bg-gradient-to-r from-green-900/20 to-emerald-900/20 rounded-xl border border-green-500/20"
+                    aria-labelledby="support">
+                    <h2 id="support" class="text-xl font-semibold text-green-300 mb-3">Need Help?</h2>
+                    <p>If you have questions about Arithmetic Magic or need assistance, reach us any time at <a
+                            href="mailto:support@swiftwf.com"
+                            class="text-cyan-400 hover:text-cyan-300 underline decoration-cyan-400/40 underline-offset-4">support@swiftwf.com</a>.
                     </p>
-                </div>
+                </section>
             </div>
-        </section>
-
-        <section class="card" aria-labelledby="gameplay">
-            <h2 id="gameplay">Interactive Play & Speech</h2>
-            <ul>
-                <li><strong>Interactive Problems:</strong> Kids see a math problem (e.g., 5 + 2) and choose from 4
-                    options. Correct answers advance the level.</li>
-                <li><strong>Voice Guidance:</strong> The app speaks the problem to the child, aiding understanding and
-                    engagement.</li>
-                <li><strong>Help Feature:</strong> Stuck? A futuristic help button demonstrates how to solve the problem
-                    step-by-step.</li>
-                <li><strong>Offline Play:</strong> Works perfectly without an internet connection on phones, tablets,
-                    and Chromebooks.</li>
-            </ul>
-        </section>
-
-        <section class="card" aria-labelledby="privacy">
-            <h2 id="privacy">Privacy at the Core</h2>
-            <ul>
-                <li><strong>No accounts or identifiers:</strong> We never request names, photos, emails, or birthdates.
-                </li>
-                <li><strong>No network calls:</strong> Arithmetic Magic does not connect to servers, third-party APIs,
-                    ads, or analytics.</li>
-                <li><strong>On-device only:</strong> Progress and settings live in local storage. Clearing the app or
-                    uninstalling it erases everything.</li>
-                <li><strong>Safe Environment:</strong> A black-themed, distraction-free interface designed for focus.
-                </li>
-            </ul>
-        </section>
-
-        <section class="card" aria-labelledby="controls">
-            <h2 id="controls">Family Controls</h2>
-            <ol>
-                <li>Open the <strong>Settings</strong> tab to manage difficulty levels and animations.</li>
-                <li>Toggle speech on or off according to the learning environment.</li>
-                <li>Delete history to reset progress and start fresh.</li>
-            </ol>
-            <p class="accent">Your child's data never leaves the device, giving you complete peace of mind.</p>
-        </section>
-
-        <section class="card" aria-labelledby="support">
-            <h2 id="support">Need Help?</h2>
-            <p>If you have questions about Arithmetic Magic or need assistance, reach us any time at <a
-                    href="mailto:support@swiftwf.com" class="accent">support@swiftwf.com</a>.</p>
-        </section>
-    </main>
+        </main>
+    </div>
 </body>
 
 </html>

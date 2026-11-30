@@ -5,166 +5,150 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Arabic Words: Daily Learning – Privacy Policy</title>
+    <link rel="icon" type="image/png" href="../assets/logo.png">
+    <link rel="apple-touch-icon" href="../assets/logo.png">
+    <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <style>
-        body {
-            margin: 0;
-            padding: 0;
-            font-family: 'Inter', sans-serif;
-            background: radial-gradient(circle at top, #1c1f3a, #090b14 65%);
-            color: #f2f6ff;
-        }
-
-        .wrapper {
-            max-width: 960px;
-            margin: 0 auto;
-            padding: 48px 20px 72px;
-        }
-
-        h1,
-        h2 {
-            color: #c9e2ff;
-        }
-
-        .card {
-            border-radius: 18px;
-            border: 1px solid rgba(119, 188, 255, 0.25);
-            background: rgba(255, 255, 255, 0.02);
-            padding: 24px 28px;
-            margin-bottom: 24px;
-        }
-
-        .accent {
-            color: #8ef1d1;
-            font-weight: 600;
-        }
-
-        ul,
-        ol {
-            padding-left: 20px;
-            line-height: 1.7;
-        }
-
-        .tabs-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 16px;
-        }
-
-        .tab-card {
-            border-radius: 16px;
-            padding: 20px;
-            background: rgba(255, 255, 255, 0.04);
-            border: 1px solid rgba(201, 226, 255, 0.2);
-        }
-    </style>
+    <link rel="stylesheet" href="../assets/theme.css">
+    <script src="../assets/galaxy.js" defer></script>
 </head>
 
-<body>
-    <main class="wrapper">
-        <div style="margin-bottom: 20px;">
-            <a href="../index.html" style="text-decoration: none; font-weight: 600; color: #8ef1d1;">
-                &larr; Back to Home
-            </a>
-        </div>
-        <header>
-            <p class="accent">Arabic Words: Daily Learning</p>
-            <h1>Privacy Policy & Learning Summary</h1>
-            <p>Your friendly Arabic vocabulary learning app for all ages.</p>
-        </header>
+<body class="text-white">
+    <!-- Galaxy Background -->
+    <div class="galaxy-background" id="galaxy"></div>
 
-        <section class="card" aria-labelledby="promise">
-            <h2 id="promise">Our Promise</h2>
-            <p>
-                Arabic Words: Daily Learning is built for learners of all ages to explore Arabic vocabulary safely. The
-                app
-                is designed with privacy at its core—it never asks for sensitive personal data such as names, emails, or
-                logins. All learning progress and preferences are stored exclusively on your device and can be deleted
-                anytime from the app or your device's settings. Once you delete the app, all data is permanently lost.
-            </p>
-        </section>
+    <div class="container mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 py-12 md:py-16">
+        <main class="glass-morphism p-8 sm:p-10 rounded-2xl futuristic-border hover-glow">
+            <header class="mb-8 flex flex-col md:flex-row items-center gap-6">
+                <img src="../assets/arabic-icon-512.png" alt="Arabic Words: Daily Learning Logo"
+                    class="h-20 w-20 md:h-24 md:w-24 object-cover rounded-2xl drop-shadow-[0_0_15px_rgba(16,185,129,0.5)] float-animation shrink-0">
+                <div class="text-center md:text-left w-full">
+                    <p class="text-emerald-300 font-semibold">Arabic Words: Daily Learning</p>
+                    <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-gradient mt-1">Privacy Policy &amp;
+                        Learning Summary</h1>
+                    <p class="text-cyan-400 mt-2">Your friendly Arabic vocabulary learning app for all ages.</p>
 
-        <section class="card" aria-labelledby="about">
-            <h2 id="about">About the App</h2>
-            <ul>
-                <li>Learn day-to-day Arabic words with ease</li>
-                <li>Hear accurate pronunciation of every Arabic word</li>
-                <li>See definitions in both Arabic and English</li>
-                <li>Perform interactive exercises to learn animal names, body parts, months, and years in Arabic</li>
-                <li>Custom keyboard designed for easy Arabic typing</li>
-                <li>Suitable for all age groups who want to learn Arabic and know English</li>
-            </ul>
-        </section>
+                    <div class="mt-6 flex flex-wrap gap-4 justify-center md:justify-start">
+                        <a href="../"
+                            class="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-6 py-3 bg-white/10 hover:bg-white/20 text-white rounded-xl shadow-lg border border-white/20 transition-all duration-300 transform hover:-translate-y-1">
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                                <path d="M20,11V13H8L13.5,18.5L12.08,19.92L4.16,12L12.08,4.08L13.5,5.5L8,11H20Z">
+                                </path>
+                            </svg>
+                            <span class="font-semibold">Back to Home</span>
+                        </a>
 
-        <section class="card" aria-labelledby="pricing">
-            <h2 id="pricing">Freemium Model</h2>
-            <p>
-                Arabic Words: Daily Learning follows a freemium approach—enjoy up to <strong>20 words</strong> and
-                <strong>2 exercises</strong> completely free. Unlock the full library of vocabulary and all exercises
-                with a one-time purchase or subscription.
-            </p>
-        </section>
-
-        <section class="card" aria-labelledby="tabs">
-            <h2 id="tabs">Key Features</h2>
-            <div class="tabs-grid">
-                <div class="tab-card">
-                    <h3>📚 Learn</h3>
-                    <p>Discover one Arabic word at a time, hear it pronounced slowly, and practice with our custom
-                        keyboard.</p>
+                        <a href="../#arabic_words"
+                            class="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-6 py-3 bg-white/5 hover:bg-white/15 text-cyan-300 rounded-xl shadow-lg border border-white/10 transition-all duration-300 transform hover:-translate-y-1">
+                            <span class="font-semibold">App Overview</span>
+                        </a>
+                    </div>
                 </div>
-                <div class="tab-card">
-                    <h3>✏️ Exercise</h3>
+            </header>
+
+            <div class="space-y-6 text-gray-300 leading-relaxed">
+                <section
+                    class="p-6 bg-gradient-to-r from-emerald-900/20 via-teal-900/20 to-cyan-900/20 rounded-xl border border-emerald-500/20"
+                    aria-labelledby="promise">
+                    <h2 id="promise" class="text-xl font-semibold text-emerald-300 mb-3">Our Promise</h2>
                     <p>
-                        Choose themed groups—animals, body parts, calendar months, and more—to reinforce your Arabic
-                        vocabulary through interactive practice.
+                        Arabic Words: Daily Learning is built for learners of all ages to explore Arabic vocabulary
+                        safely. The app is designed with privacy at its core—it never asks for sensitive personal data
+                        such as names, emails, or logins. All learning progress and preferences are stored exclusively
+                        on your device and can be deleted anytime from the app or your device's settings. Once you
+                        delete the app, all data is permanently lost.
                     </p>
-                </div>
-                <div class="tab-card">
-                    <h3>🔤 Bilingual Definitions</h3>
-                    <p>See word meanings in both English and Arabic for better understanding and context.</p>
-                </div>
-                <div class="tab-card">
-                    <h3>⚙️ Settings</h3>
-                    <p>Reset progress, customize voice settings, and manage your learning preferences—all from one
-                        screen.</p>
-                </div>
+                </section>
+
+                <section class="p-6 rounded-xl bg-black/30 border border-purple-500/20" aria-labelledby="about">
+                    <h2 id="about" class="text-xl font-semibold text-purple-300 mb-3">About the App</h2>
+                    <ul class="list-disc list-inside space-y-2">
+                        <li>Learn day-to-day Arabic words with ease</li>
+                        <li>Hear accurate pronunciation of every Arabic word</li>
+                        <li>See definitions in both Arabic and English</li>
+                        <li>Perform interactive exercises to learn animal names, body parts, months, and years in Arabic
+                        </li>
+                        <li>Custom keyboard designed for easy Arabic typing</li>
+                        <li>Suitable for all age groups who want to learn Arabic and know English</li>
+                    </ul>
+                </section>
+
+                <section class="p-6 bg-gradient-to-r from-blue-900/20 to-indigo-900/20 rounded-xl border border-blue-500/20"
+                    aria-labelledby="pricing">
+                    <h2 id="pricing" class="text-xl font-semibold text-blue-300 mb-3">Freemium Model</h2>
+                    <p>
+                        Arabic Words: Daily Learning follows a freemium approach—enjoy up to <strong>20 words</strong>
+                        and <strong>2 exercises</strong> completely free. Unlock the full library of vocabulary and all
+                        exercises with a one-time purchase or subscription.
+                    </p>
+                </section>
+
+                <section class="p-6 rounded-xl bg-black/30 border border-purple-500/20" aria-labelledby="tabs">
+                    <h2 id="tabs" class="text-xl font-semibold text-purple-300 mb-4">Key Features</h2>
+                    <div class="grid gap-4 sm:grid-cols-2">
+                        <div class="p-4 rounded-xl border border-teal-500/20 bg-teal-900/10">
+                            <h3 class="text-lg font-semibold text-teal-300 mb-2">📚 Learn</h3>
+                            <p>Discover one Arabic word at a time, hear it pronounced slowly, and practice with our
+                                custom keyboard.</p>
+                        </div>
+                        <div class="p-4 rounded-xl border border-cyan-500/20 bg-cyan-900/10">
+                            <h3 class="text-lg font-semibold text-cyan-300 mb-2">✏️ Exercise</h3>
+                            <p>
+                                Choose themed groups—animals, body parts, calendar months, and more—to reinforce your
+                                Arabic vocabulary through interactive practice.
+                            </p>
+                        </div>
+                        <div class="p-4 rounded-xl border border-green-500/20 bg-green-900/10">
+                            <h3 class="text-lg font-semibold text-green-300 mb-2">🔤 Bilingual Definitions</h3>
+                            <p>See word meanings in both English and Arabic for better understanding and context.</p>
+                        </div>
+                        <div class="p-4 rounded-xl border border-yellow-500/20 bg-yellow-900/10">
+                            <h3 class="text-lg font-semibold text-yellow-200 mb-2">⚙️ Settings</h3>
+                            <p>Reset progress, customize voice settings, and manage your learning preferences—all from
+                                one screen.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="p-6 rounded-xl bg-black/30 border border-purple-500/20" aria-labelledby="privacy">
+                    <h2 id="privacy" class="text-xl font-semibold text-purple-300 mb-3">Privacy at the Core</h2>
+                    <ul class="list-disc list-inside space-y-2">
+                        <li><strong>No accounts or identifiers:</strong> We never request names, photos, emails, or
+                            birthdates.</li>
+                        <li><strong>No sensitive data:</strong> The app does not ask for or collect any sensitive
+                            personal information.</li>
+                        <li><strong>On-device only:</strong> All your progress and settings live in local storage on
+                            your device. Clearing the app data or uninstalling it erases everything permanently.</li>
+                        <li><strong>Your control:</strong> You can delete all data from the app's settings screen or
+                            from your device's application settings at any time.</li>
+                        <li><strong>Custom keyboard:</strong> The built-in Arabic keyboard keeps typing secure within
+                            the app.</li>
+                    </ul>
+                </section>
+
+                <section class="p-6 rounded-xl bg-black/30 border border-purple-500/20" aria-labelledby="controls">
+                    <h2 id="controls" class="text-xl font-semibold text-purple-300 mb-3">User Controls</h2>
+                    <ol class="list-decimal list-inside space-y-2">
+                        <li>Open the <strong>Settings</strong> tab to reset all progress or delete saved data
+                            instantly.</li>
+                        <li>Toggle pronunciation options to control how words are read aloud.</li>
+                        <li>Customize which definitions (English/Arabic) are spoken during learning.</li>
+                    </ol>
+                    <p class="text-emerald-300 font-semibold mt-3">Because all data stays on your device, you have
+                        complete control over your privacy.</p>
+                </section>
+
+                <section class="p-6 bg-gradient-to-r from-green-900/20 to-emerald-900/20 rounded-xl border border-green-500/20"
+                    aria-labelledby="support">
+                    <h2 id="support" class="text-xl font-semibold text-green-300 mb-3">Need Help?</h2>
+                    <p>If you have questions about Arabic Words: Daily Learning, vocabulary content, or data
+                        management, reach us any time at <a href="mailto:support@swiftwf.com"
+                            class="text-cyan-400 hover:text-cyan-300 underline decoration-cyan-400/40 underline-offset-4">support@swiftwf.com</a>.
+                    </p>
+                </section>
             </div>
-        </section>
-
-        <section class="card" aria-labelledby="privacy">
-            <h2 id="privacy">Privacy at the Core</h2>
-            <ul>
-                <li><strong>No accounts or identifiers:</strong> We never request names, photos, emails, or birthdates.
-                </li>
-                <li><strong>No sensitive data:</strong> The app does not ask for or collect any sensitive personal
-                    information.</li>
-                <li><strong>On-device only:</strong> All your progress and settings live in local storage on your
-                    device.
-                    Clearing the app data or uninstalling it erases everything permanently.</li>
-                <li><strong>Your control:</strong> You can delete all data from the app's settings screen or from your
-                    device's application settings at any time.</li>
-                <li><strong>Custom keyboard:</strong> The built-in Arabic keyboard keeps typing secure within the app.
-                </li>
-            </ul>
-        </section>
-
-        <section class="card" aria-labelledby="controls">
-            <h2 id="controls">User Controls</h2>
-            <ol>
-                <li>Open the <strong>Settings</strong> tab to reset all progress or delete saved data instantly.</li>
-                <li>Toggle pronunciation options to control how words are read aloud.</li>
-                <li>Customize which definitions (English/Arabic) are spoken during learning.</li>
-            </ol>
-            <p class="accent">Because all data stays on your device, you have complete control over your privacy.</p>
-        </section>
-
-        <section class="card" aria-labelledby="support">
-            <h2 id="support">Need Help?</h2>
-            <p>If you have questions about Arabic Words: Daily Learning, vocabulary content, or data management, reach
-                us any time at <a href="mailto:support@swiftwf.com" class="accent">support@swiftwf.com</a>.</p>
-        </section>
-    </main>
+        </main>
+    </div>
 </body>
 
 </html>
