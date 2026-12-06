@@ -115,7 +115,7 @@
     <section>
       <h2>5. Storage and Retention</h2>
       <p><strong>On your device:</strong> plans and inputs in local app storage until you delete them in History, clear app storage, or uninstall.</p>
-      <p><strong>On our servers:</strong> plan-generation payloads are kept only as long as needed to operate the service, comply with law, and maintain security.</p>
+      <p><strong>On our servers:</strong> plan-generation payloads are processed on our n8n server (n8n.swiftwf.com) with OpenRouter and Google Gemini as processors, and kept only as long as needed to operate the service, comply with law, and maintain security.</p>
       <p><strong>RevenueCat / Google:</strong> retention per their policies.</p>
     </section>
 
@@ -125,7 +125,10 @@
       <ul>
         <li>Google Play / Google Play Billing — <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
         <li>RevenueCat, Inc. — <a href="https://www.revenuecat.com/privacy">RevenueCat Privacy Policy</a></li>
-        <li>Swift Workflow API (Google Cloud API Gateway) — verify-payments and income-tax-guide endpoints at swift-workflow-gateway-8lui5ysw.uc.gateway.dev</li>
+        <li>Google Cloud API Gateway (Swift Workflow) — verify-payments and income-tax-guide at swift-workflow-gateway-8lui5ysw.uc.gateway.dev</li>
+        <li>Swift Workflow n8n server (n8n.swiftwf.com) — orchestrates paid tax plan generation</li>
+        <li>OpenRouter (OpenRouter, Inc.) — AI model routing as a processor via our n8n server — <a href="https://openrouter.ai/privacy">OpenRouter Privacy Policy</a></li>
+        <li>Google (Gemini API, paid tier) — AI processing as a processor via our n8n server — <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
       </ul>
     </section>
 
