@@ -1,161 +1,184 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PortfolioPulse – Privacy Policy</title>
-    <link rel="icon" type="image/png" href="../assets/logo.png">
-    <link rel="apple-touch-icon" href="../assets/logo.png">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../assets/theme.css">
-    <script src="../assets/galaxy.js" defer></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PortfolioPulse — Privacy Policy</title>
+  <meta name="description" content="Privacy policy for PortfolioPulse (com.swiftwf.PortfolioPulse) by Swift Workflow / Amir Qayyum Khan." />
+  <style>
+    :root {
+      --bg: #0f0f14;
+      --card: #1a1a24;
+      --text: #e8e8f0;
+      --muted: #a8a8bc;
+      --accent: #7b33f7;
+      --border: #2a2a3a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+    h1 {
+      font-size: 1.75rem;
+      margin: 0 0 0.5rem;
+      color: #fff;
+    }
+    .meta {
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin-bottom: 0.35rem;
+    }
+    .effective {
+      font-style: italic;
+      color: var(--muted);
+      margin-bottom: 1.75rem;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem 1.35rem;
+      margin-bottom: 1rem;
+    }
+    h2 {
+      font-size: 1.1rem;
+      margin: 0 0 0.75rem;
+      color: #fff;
+    }
+    p { margin: 0 0 0.75rem; }
+    p:last-child { margin-bottom: 0; }
+    ul { margin: 0 0 0.5rem; padding-left: 1.25rem; }
+    li { margin-bottom: 0.45rem; }
+    a { color: #9d7cff; }
+    footer {
+      margin-top: 2rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
 </head>
+<body>
+  <main class="wrap">
+    <h1>PortfolioPulse — Privacy Policy</h1>
+    <p class="meta"><strong>App name:</strong> PortfolioPulse</p>
+    <p class="meta"><strong>Package:</strong> com.swiftwf.PortfolioPulse</p>
+    <p class="meta"><strong>Google Play developer:</strong> Swift Workflow</p>
+    <p class="meta"><strong>Legal entity:</strong> Amir Qayyum Khan (individual), trading as Swift Workflow</p>
+    <p class="meta"><strong>Contact:</strong> <a href="mailto:support@swiftwf.com">support@swiftwf.com</a></p>
+    <p class="meta"><strong>Address:</strong> House 214, Block D1, Johar Town, Lahore 54000, Pakistan</p>
+    <p class="meta"><strong>Website:</strong> <a href="https://site.swiftwf.com/">https://site.swiftwf.com/</a></p>
+    <p class="effective">Effective date: 7 December 2026</p>
 
-<body class="text-white">
-    <!-- Galaxy Background -->
-    <div class="galaxy-background" id="galaxy"></div>
+    <section>
+      <h2>1. Introduction</h2>
+      <p>This Privacy Policy describes how Amir Qayyum Khan (individual), trading as Swift Workflow ("we", "us", "our"), collects, uses, stores, and shares information when you use the <strong>PortfolioPulse</strong> mobile application (the "App").</p>
+      <p>App name: PortfolioPulse. Android package name: com.swiftwf.PortfolioPulse. Google Play developer name: Swift Workflow.</p>
+      <p>PortfolioPulse helps investors review market news and signals for a portfolio of assets they enter (stocks, ETFs, mutual funds, crypto, commodities, and similar holdings). The App does not provide licensed financial advice and is not a broker or bank.</p>
+    </section>
 
-    <div class="container mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 py-12 md:py-16">
-        <main class="glass-morphism p-8 sm:p-10 rounded-2xl futuristic-border hover-glow">
-            <header class="mb-8 flex flex-col md:flex-row items-center gap-6">
-                <img src="../assets/portfolio_logo2.png" alt="PortfolioPulse Logo"
-                    class="h-20 w-20 md:h-24 md:w-24 object-cover rounded-2xl drop-shadow-[0_0_15px_rgba(139,92,246,0.5)] float-animation shrink-0">
-                <div class="text-center md:text-left w-full">
-                    <p class="text-violet-300 font-semibold">PortfolioPulse – Smart Investment Analyzer</p>
-                    <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-gradient mt-1">Privacy Policy</h1>
-                    <p class="text-cyan-400 mt-2">Last updated: December 23, 2025</p>
+    <section>
+      <h2>2. What Stays on Your Device and What Is Sent</h2>
+      <p><strong>On your device:</strong> portfolio allocations (percentages and any optional amounts), tripwire rules, cached reports, and app preferences are stored in local app storage. We do not require you to create an account, and we do not ask for your name, email, phone number, or financial account credentials.</p>
+      <p><strong>Analysis requests used by the current App screens:</strong> when you submit or refresh a portfolio, news, or asset analysis, the App sends the following to our Google Cloud API Gateway (<code>swift-workflow-gateway-8lui5ysw.uc.gateway.dev</code>, paths <code>/portfolio</code>, <code>/portfolio-news</code>, and <code>/portfolio-assets</code>): the country or market you selected, the investment goal you entered, each asset's type, name, symbol, and allocation percentage, the date of the request, and, when you refresh, prior analysis results so the report can be updated.</p>
+      <p><strong>v2 intelligence feed (when used):</strong> the App may call <code>https://n8n.swiftwf.com/webhook/v2/feed</code> with only <code>{ region, assets: [{ symbol, type }] }</code>. That request does not include allocation percentages, dollar amounts, or your identity. It is authenticated with an application key included in the official App build (not a user password and not unique to you).</p>
+      <p><strong>Push notifications:</strong> if you grant notification permission, the App obtains a Firebase Cloud Messaging (FCM) device token and subscribes to topic names derived from your selected region and the ticker symbols in your portfolio (not your name or an account ID).</p>
+      <p>On-device video walkthroughs, if shown, play locally and do not use the microphone.</p>
+    </section>
 
-                    <div class="mt-6 flex flex-wrap gap-4 justify-center md:justify-start">
-                        <a href="../"
-                            class="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-6 py-3 bg-white/10 hover:bg-white/20 text-white rounded-xl shadow-lg border border-white/20 transition-all duration-300 transform hover:-translate-y-1">
-                            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
-                                <path d="M20,11V13H8L13.5,18.5L12.08,19.92L4.16,12L12.08,4.08L13.5,5.5L8,11H20Z">
-                                </path>
-                            </svg>
-                            <span class="font-semibold">Back to Home</span>
-                        </a>
+    <section>
+      <h2>3. Information We Process</h2>
+      <ul>
+        <li>Portfolio inputs you provide: selected country or market, investment goal, and each asset's type, name, symbol, and allocation percentage.</li>
+        <li>Notification data (only if you allow notifications): an FCM device token and topic subscriptions for your region and ticker symbols.</li>
+        <li>Technical data automatically involved in HTTPS requests: IP address, request timestamps, and device/OS information typical of API calls. We do not operate a separate in-app analytics or advertising SDK.</li>
+      </ul>
+      <p>We do not ask for your name, email address, phone number, government ID, or brokerage or bank account credentials. If you email support, we process the contact details and message you send only to respond.</p>
+    </section>
 
-                        <a href="../#portfolio_pulse"
-                            class="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-6 py-3 bg-white/5 hover:bg-white/15 text-cyan-300 rounded-xl shadow-lg border border-white/10 transition-all duration-300 transform hover:-translate-y-1">
-                            <span class="font-semibold">App Overview</span>
-                        </a>
-                    </div>
-                </div>
-            </header>
+    <section>
+      <h2>4. How We Use Information</h2>
+      <ul>
+        <li>Generate the market news, portfolio analysis, and signals you request.</li>
+        <li>Maintain shared, impersonal market-data caches (prices, headlines, and regional briefs) so the service can run.</li>
+        <li>Deliver optional push alerts about tickers or regions you follow.</li>
+        <li>Operate, secure, and support the App.</li>
+        <li>Respond to privacy and support requests.</li>
+      </ul>
+    </section>
 
-            <div class="space-y-6 text-gray-300 leading-relaxed">
-                <section
-                    class="p-6 bg-gradient-to-r from-violet-900/20 via-purple-900/20 to-fuchsia-900/20 rounded-xl border border-violet-500/20">
-                    <h2 class="text-xl font-semibold text-violet-300 mb-3">About PortfolioPulse</h2>
-                    <p>
-                        PortfolioPulse helps investors make informed decisions by analyzing diversified portfolios across
-                        global markets. The app converts complex market data, news, and macroeconomic signals into
-                        structured, actionable insights — delivered in a clean, mobile-friendly format.
-                    </p>
-                </section>
+    <section>
+      <h2>5. Storage and Retention</h2>
+      <p><strong>On your device:</strong> portfolio inputs, cached reports, tripwires, and notification topic lists remain in local app storage until you clear the App's storage or uninstall. The current App does not include a separate in-app "delete all data" button.</p>
+      <p><strong>On our servers:</strong> analysis requests are processed through our API Gateway and workflows to generate a report. We do not operate a user-account database of portfolios. Request logs and processing artifacts may be kept only as long as needed to operate, secure, and debug the service, and to comply with law.</p>
+      <p>When the v2 feed is used, ticker-level and region-level caches and a public signal ledger store impersonal market data (symbols, prices, summaries), not your allocation weights or identity. Requesting a symbol may add it to a shared watchlist used to refresh market data for all users.</p>
+      <p><strong>Firebase / Google:</strong> device tokens and topic subscriptions are retained per their policies until you unsubscribe, clear app data, or uninstall.</p>
+    </section>
 
-                <section class="p-6 rounded-xl bg-black/30 border border-purple-500/20">
-                    <h2 class="text-xl font-semibold text-purple-300 mb-3">What You Can Analyze</h2>
-                    <ul class="list-disc list-inside space-y-2">
-                        <li>Stocks</li>
-                        <li>ETFs</li>
-                        <li>Mutual Funds</li>
-                        <li>Crypto Assets</li>
-                        <li>Gold &amp; Commodities</li>
-                    </ul>
-                    <p class="mt-3">Users simply enter their portfolio allocation (totaling 100%), select their country
-                        or market, and receive a comprehensive analytical report.</p>
-                </section>
+    <section>
+      <h2>6. Third Parties</h2>
+      <p>We do not sell your personal information. We use the following service providers as processors to run the App:</p>
+      <ul>
+        <li>Google Cloud API Gateway (Swift Workflow) — HTTPS entry point for analysis endpoints on swift-workflow-gateway-8lui5ysw.uc.gateway.dev — <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+        <li>Swift Workflow n8n server (n8n.swiftwf.com) — orchestrates market-data workflows and the v2 feed webhook at <code>https://n8n.swiftwf.com/webhook/v2/feed</code></li>
+        <li>Google Firebase Cloud Messaging — push notification delivery — <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security</a></li>
+        <li>Yahoo Finance, CoinGecko, and Google News RSS — public market-data sources used by our backend to build reports (symbols and regions, not your name or allocation weights)</li>
+        <li>OpenRouter (OpenRouter, Inc.) — AI model routing used as a processor for market summaries via our n8n server — <a href="https://openrouter.ai/privacy">OpenRouter Privacy Policy</a></li>
+        <li>Google (Gemini API) — AI processing used as a processor via our n8n server — <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+        <li>Groq — optional AI processing used as a processor via our n8n server when configured — <a href="https://groq.com/privacy-policy">Groq Privacy Policy</a></li>
+      </ul>
+      <p>We may disclose information when required by law, court order, or to protect rights and safety.</p>
+    </section>
 
-                <section class="p-6 rounded-xl bg-black/30 border border-purple-500/20"
-                    aria-labelledby="data-protection">
-                    <h2 id="data-protection" class="text-xl font-semibold text-purple-300 mb-3">Data Protection &amp;
-                        Privacy</h2>
-                    <p class="text-emerald-300 font-semibold mb-3">Privacy Commitment for PortfolioPulse Users</p>
-                    <ol class="list-decimal list-inside space-y-3">
-                        <li>
-                            <strong>No Sensitive Data Collection:</strong>
-                            We do not collect personal identifiers such as names, emails, phone numbers, or exact
-                            financial account details. The app is designed to function without requiring any personal
-                            information.
-                        </li>
-                        <li>
-                            <strong>On-Device Storage:</strong>
-                            All portfolio allocations (e.g., 20% in Gold, 80% in Stocks) and data entered by the user
-                            are saved exclusively on the user's device. We do not sync your portfolio data to our
-                            servers or maintain any central database of user portfolios.
-                        </li>
-                        <li>
-                            <strong>Real-Time Data Usage:</strong>
-                            To provide up-to-date market news and sentiment tracking, the app takes the user's selected
-                            country or market as input from a provided dropdown. This information is used to fetch
-                            real-time news and macro-economic signals from the internet.
-                        </li>
-                        <li>
-                            <strong>Data Discard Policy:</strong>
-                            Information used for real-time analysis is processed in-memory to generate your report. This
-                            data is not saved or stored after usage; it is discarded immediately once the analysis is
-                            complete.
-                        </li>
-                    </ol>
-                </section>
+    <section>
+      <h2>7. Security</h2>
+      <p>API traffic uses HTTPS (TLS). The v2 feed uses an application key included in the official App build; this is not a user password and is not unique to you.</p>
+      <p>You are responsible for securing your device. No method of transmission or storage is 100% secure.</p>
+    </section>
 
-                <section class="p-6 rounded-xl bg-black/30 border border-purple-500/20">
-                    <h2 class="text-xl font-semibold text-purple-300 mb-3">Key Capabilities</h2>
-                    <ul class="list-disc list-inside space-y-2">
-                        <li>Portfolio performance and risk assessment</li>
-                        <li>Macro-economic impact analysis (interest rates, inflation, currency)</li>
-                        <li>Market news and sentiment tracking with source links</li>
-                        <li>Asset-level insights and benchmarking</li>
-                        <li>SIP and allocation guidance</li>
-                        <li>Rule-based exit and rebalance signals</li>
-                    </ul>
-                </section>
+    <section>
+      <h2>8. Your Choices and Deletion</h2>
+      <ul>
+        <li>Notifications: you can deny permission or later disable notifications in Android settings.</li>
+        <li>Device: Android Settings → Apps → PortfolioPulse → Storage &amp; cache → Clear storage (removes all locally saved portfolio data).</li>
+        <li>Email <a href="mailto:support@swiftwf.com">support@swiftwf.com</a> to request deletion of any server-side logs or support correspondence. Because we do not create user accounts, we may not be able to locate a specific portfolio on our servers; include dates or other details you can share.</li>
+        <li>You may stop using the App and uninstall it at any time.</li>
+      </ul>
+    </section>
 
-                <section class="p-6 rounded-xl bg-black/30 border border-purple-500/20">
-                    <h2 class="text-xl font-semibold text-purple-300 mb-3">User Responsibility</h2>
-                    <p>
-                        Users should <strong>double-check all information</strong> entered, including portfolio
-                        allocations and market selections, to ensure the resulting analysis is accurate and relevant to
-                        their needs.
-                    </p>
-                </section>
+    <section>
+      <h2>9. Children</h2>
+      <p>The App is intended for adults making investment research decisions. We do not knowingly collect personal information from children under 13. Contact us if you believe a child has provided information.</p>
+    </section>
 
-                <section class="p-6 rounded-xl bg-black/30 border border-purple-500/20">
-                    <h2 class="text-xl font-semibold text-purple-300 mb-3">Designed for Serious Investors</h2>
-                    <p>
-                        PortfolioPulse focuses on long-term wealth building, capital preservation, and disciplined
-                        decision-making. Outputs are concise, objective, and optimized for mobile consumption — no
-                        noise, no hype.
-                    </p>
-                </section>
+    <section>
+      <h2>10. International Processing</h2>
+      <p>Our backend and third-party providers may process data in jurisdictions outside Pakistan (including the United States, where Google, Firebase, and some AI processors operate). We use providers that commit to appropriate safeguards.</p>
+    </section>
 
-                <section class="p-6 bg-gradient-to-r from-amber-900/20 to-orange-900/20 rounded-xl border border-amber-500/20"
-                    aria-labelledby="disclaimer">
-                    <h2 id="disclaimer" class="text-xl font-semibold text-amber-300 mb-3">Disclaimer</h2>
-                    <p>
-                        PortfolioPulse is an independent analysis tool and does not provide financial advice. All
-                        information is for educational and informational purposes only. Users should consult licensed
-                        financial professionals before making investment decisions.
-                    </p>
-                </section>
+    <section>
+      <h2>11. Changes</h2>
+      <p>We may update this policy. We will post the revised text in the App, update the effective date, and publish the current version at <a href="https://site.swiftwf.com/PortfolioPulse/privacy.html">https://site.swiftwf.com/PortfolioPulse/privacy.html</a>.</p>
+    </section>
 
-                <section class="p-6 bg-gradient-to-r from-blue-900/20 to-cyan-900/20 rounded-xl border border-cyan-500/20"
-                    aria-labelledby="contact">
-                    <h2 id="contact" class="text-xl font-semibold text-cyan-300 mb-3">Contact Information</h2>
-                    <p><strong>Email:</strong> <a href="mailto:support@swiftwf.com"
-                            class="text-cyan-400 hover:text-cyan-300 underline decoration-cyan-400/40 underline-offset-4">support@swiftwf.com</a>
-                    </p>
-                    <p><strong>Website:</strong> <a href="https://site.swiftwf.com/"
-                            class="text-cyan-400 hover:text-cyan-300 underline decoration-cyan-400/40 underline-offset-4">https://site.swiftwf.com/</a>
-                    </p>
-                    <p><strong>Address:</strong> Pakistan</p>
-                </section>
-            </div>
-        </main>
-    </div>
+    <section>
+      <h2>12. Contact</h2>
+      <p>Swift Workflow (Amir Qayyum Khan, individual)<br />
+      Email: <a href="mailto:support@swiftwf.com">support@swiftwf.com</a><br />
+      House 214, Block D1, Johar Town, Lahore 54000, Pakistan<br />
+      <a href="https://site.swiftwf.com/">https://site.swiftwf.com/</a></p>
+    </section>
+
+    <footer>© Swift Workflow — PortfolioPulse · com.swiftwf.PortfolioPulse</footer>
+  </main>
 </body>
-
 </html>
