@@ -88,17 +88,15 @@
 
     <section>
       <h2>2. What Stays on Your Device and What Is Sent</h2>
-      <p><strong>On your device:</strong> portfolio allocations (percentages and any optional amounts), tripwire rules, cached reports, and app preferences are stored in local app storage. We do not require you to create an account, and we do not ask for your name, email, phone number, or financial account credentials.</p>
-      <p><strong>Analysis requests used by the current App screens:</strong> when you submit or refresh a portfolio, news, or asset analysis, the App sends the following to our Google Cloud API Gateway (<code>swift-workflow-gateway-8lui5ysw.uc.gateway.dev</code>, paths <code>/portfolio</code>, <code>/portfolio-news</code>, and <code>/portfolio-assets</code>): the country or market you selected, the investment goal you entered, each asset's type, name, symbol, and allocation percentage, the date of the request, and, when you refresh, prior analysis results so the report can be updated.</p>
-      <p><strong>v2 intelligence feed (when used):</strong> the App may call <code>https://n8n.swiftwf.com/webhook/v2/feed</code> with only <code>{ region, assets: [{ symbol, type }] }</code>. That request does not include allocation percentages, dollar amounts, or your identity. It is authenticated with an application key included in the official App build (not a user password and not unique to you).</p>
+      <p><strong>On your device:</strong> portfolio allocations (weights/percentages), investment focus, tripwire rules, cached reports, and app preferences are stored in local app storage. We do not require you to create an account, and we do not ask for your name, email, phone number, or financial account credentials.</p>
+      <p><strong>Market feed requests (v2 zero-knowledge pipeline):</strong> all current App screens call <code>https://n8n.swiftwf.com/webhook/v2/feed</code> with only <code>{ region, assets: [{ symbol, type }] }</code>. That request does not include allocation percentages, dollar amounts, notes, or your identity. It is authenticated with an application key included in the official App build (not a user password and not unique to you).</p>
       <p><strong>Push notifications:</strong> if you grant notification permission, the App obtains a Firebase Cloud Messaging (FCM) device token and subscribes to topic names derived from your selected region and the ticker symbols in your portfolio (not your name or an account ID).</p>
-      <p>On-device video walkthroughs, if shown, play locally and do not use the microphone.</p>
     </section>
 
     <section>
       <h2>3. Information We Process</h2>
       <ul>
-        <li>Portfolio inputs you provide: selected country or market, investment goal, and each asset's type, name, symbol, and allocation percentage.</li>
+        <li>Watchlist &amp; region inputs sent to fetch market data: selected region code and each asset's symbol and asset type (no amounts or allocation percentages leave your device).</li>
         <li>Notification data (only if you allow notifications): an FCM device token and topic subscriptions for your region and ticker symbols.</li>
         <li>Technical data automatically involved in HTTPS requests: IP address, request timestamps, and device/OS information typical of API calls. We do not operate a separate in-app analytics or advertising SDK.</li>
       </ul>
@@ -118,9 +116,9 @@
 
     <section>
       <h2>5. Storage and Retention</h2>
-      <p><strong>On your device:</strong> portfolio inputs, cached reports, tripwires, and notification topic lists remain in local app storage until you clear the App's storage or uninstall. The current App does not include a separate in-app "delete all data" button.</p>
-      <p><strong>On our servers:</strong> analysis requests are processed through our API Gateway and workflows to generate a report. We do not operate a user-account database of portfolios. Request logs and processing artifacts may be kept only as long as needed to operate, secure, and debug the service, and to comply with law.</p>
-      <p>When the v2 feed is used, ticker-level and region-level caches and a public signal ledger store impersonal market data (symbols, prices, summaries), not your allocation weights or identity. Requesting a symbol may add it to a shared watchlist used to refresh market data for all users.</p>
+      <p><strong>On your device:</strong> portfolio inputs, weights, cached feeds, tripwires, and notification topic lists remain in local app storage until you tap <strong>Portfolio → Reset Local Device Data</strong>, clear the App's storage in Android settings, or uninstall.</p>
+      <p><strong>On our servers:</strong> we do not operate a user-account database of portfolios. Request logs and processing artifacts may be kept only as long as needed to operate, secure, and debug the service, and to comply with law.</p>
+      <p>Ticker-level and region-level caches and a public signal ledger store impersonal market data (symbols, prices, summaries), not your allocation weights or identity. Requesting a symbol may add it to a shared watchlist used to refresh market data for all users.</p>
       <p><strong>Firebase / Google:</strong> device tokens and topic subscriptions are retained per their policies until you unsubscribe, clear app data, or uninstall.</p>
     </section>
 
@@ -128,7 +126,6 @@
       <h2>6. Third Parties</h2>
       <p>We do not sell your personal information. We use the following service providers as processors to run the App:</p>
       <ul>
-        <li>Google Cloud API Gateway (Swift Workflow) — HTTPS entry point for analysis endpoints on swift-workflow-gateway-8lui5ysw.uc.gateway.dev — <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
         <li>Swift Workflow n8n server (n8n.swiftwf.com) — orchestrates market-data workflows and the v2 feed webhook at <code>https://n8n.swiftwf.com/webhook/v2/feed</code></li>
         <li>Google Firebase Cloud Messaging — push notification delivery — <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security</a></li>
         <li>Yahoo Finance, CoinGecko, and Google News RSS — public market-data sources used by our backend to build reports (symbols and regions, not your name or allocation weights)</li>
@@ -148,6 +145,7 @@
     <section>
       <h2>8. Your Choices and Deletion</h2>
       <ul>
+        <li>In-app reset: tap <strong>Portfolio → Reset Local Device Data</strong> to clear all locally saved holdings, weights, tripwires, and cached feeds.</li>
         <li>Notifications: you can deny permission or later disable notifications in Android settings.</li>
         <li>Device: Android Settings → Apps → PortfolioPulse → Storage &amp; cache → Clear storage (removes all locally saved portfolio data).</li>
         <li>Email <a href="mailto:support@swiftwf.com">support@swiftwf.com</a> to request deletion of any server-side logs or support correspondence. Because we do not create user accounts, we may not be able to locate a specific portfolio on our servers; include dates or other details you can share.</li>
