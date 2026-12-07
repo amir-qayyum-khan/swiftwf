@@ -18,7 +18,7 @@
         122, 124, 112, 59, 115, 132, 129, 115, 118, 132, 128, 77, 129, 127, 124, 125, 125, 130, 128,
     ];
     const SHIFT = 13;
-    const DEFAULT_SUBJECT = 'SwiftTales Studio — NVIDIA GPU / Donation Support';
+    const DEFAULT_SUBJECT = 'Swift Workflow — NVIDIA GPU / Donation Support';
 
     /**
      * Decode obfuscated char codes into a contact address.
