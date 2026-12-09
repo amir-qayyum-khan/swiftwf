@@ -254,54 +254,81 @@
 
                     <div class="mt-10">
                         <h2 class="text-xl font-semibold text-purple-300 mb-4">Open Source</h2>
-                        <a href="https://github.com/amir-qayyum-khan/qa-agent" target="_blank" rel="noopener noreferrer"
-                            class="group relative flex flex-col md:flex-row items-center md:items-start text-center md:text-left gap-6 p-8 bg-black/40 backdrop-blur-xl rounded-2xl border border-white/10 overflow-hidden transition-all duration-500 hover:border-sky-400/50 hover:shadow-[0_0_30px_rgba(56,189,248,0.2)] hover:-translate-y-1">
+                        <article
+                            class="group relative p-8 bg-black/40 backdrop-blur-xl rounded-2xl border border-white/10 overflow-hidden transition-all duration-500 hover:border-sky-400/50 hover:shadow-[0_0_30px_rgba(56,189,248,0.2)]">
                             <div
-                                class="absolute inset-0 bg-gradient-to-r from-sky-500/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                                class="absolute inset-0 bg-gradient-to-r from-sky-500/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none">
                             </div>
 
-                            <div
-                                class="relative shrink-0 w-20 h-20 rounded-2xl bg-gradient-to-br from-sky-900 to-black p-0.5 shadow-lg group-hover:shadow-sky-500/25 transition-all duration-500 group-hover:scale-110">
-                                <div class="w-full h-full rounded-2xl overflow-hidden bg-[#0f172a] flex items-center justify-center">
-                                    <svg class="w-12 h-12" viewBox="0 0 64 64" fill="none" aria-hidden="true">
-                                        <rect x="8" y="10" width="48" height="44" rx="10" fill="#0b1324" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="2.5" />
-                                        <path d="M18 24l7 6-7 6" stroke="#38bdf8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
-                                        <path d="M28 36h8" stroke="#38bdf8" stroke-width="3.5" stroke-linecap="round" />
-                                        <circle cx="44" cy="42" r="10" fill="#064e3b" stroke="#34d399" stroke-width="2" />
-                                        <path d="M39.5 42l3 3 6-6" stroke="#34d399" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
-                                    </svg>
+                            <div class="relative flex flex-col md:flex-row items-center md:items-start text-center md:text-left gap-6">
+                                <div
+                                    class="relative shrink-0 w-20 h-20 rounded-2xl bg-gradient-to-br from-sky-900 to-black p-0.5 shadow-lg group-hover:shadow-sky-500/25 transition-all duration-500 group-hover:scale-110">
+                                    <div class="w-full h-full rounded-2xl overflow-hidden bg-[#0f172a] flex items-center justify-center">
+                                        <svg class="w-12 h-12" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                                            <rect x="8" y="10" width="48" height="44" rx="10" fill="#0b1324" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="2.5" />
+                                            <path d="M18 24l7 6-7 6" stroke="#38bdf8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+                                            <path d="M28 36h8" stroke="#38bdf8" stroke-width="3.5" stroke-linecap="round" />
+                                            <circle cx="44" cy="42" r="10" fill="#064e3b" stroke="#34d399" stroke-width="2" />
+                                            <path d="M39.5 42l3 3 6-6" stroke="#34d399" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                                        </svg>
+                                    </div>
+                                </div>
+
+                                <div class="relative flex-1 space-y-3 min-w-0">
+                                    <div class="flex flex-wrap items-center justify-center md:justify-start gap-2.5">
+                                        <h3 class="text-xl font-bold text-white group-hover:text-sky-300 transition-colors">
+                                            QA Skill
+                                        </h3>
+                                        <span class="text-xs font-medium px-2.5 py-0.5 rounded-full bg-white/10 text-gray-200 border border-white/15">
+                                            Claude Code &bull; Cursor &bull; Antigravity &bull; Open Source
+                                        </span>
+                                    </div>
+
+                                    <p class="text-sm text-gray-300 leading-relaxed font-light">
+                                        On-demand AI QA for any feature via <span class="font-mono text-sky-300">/qa</span>, <span class="font-mono text-sky-300">/qa-init</span>, and <span class="font-mono text-sky-300">/qa-files</span>&mdash;runs lint &amp; security scans, proves bugs with failing unit tests, records Playwright E2E &amp; manual walkthrough videos, runs k6 load tests, and builds an 8-tab offline HTML report.
+                                    </p>
+
+                                    <div class="flex flex-wrap items-center justify-center md:justify-start gap-2 pt-0.5">
+                                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 text-gray-300 border border-white/10">Playwright E2E + Video</span>
+                                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 text-gray-300 border border-white/10">k6 Load Tests</span>
+                                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 text-gray-300 border border-white/10">Unit-Test Proof</span>
+                                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 text-gray-300 border border-white/10">8-Tab Offline Report</span>
+                                        <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 text-gray-300 border border-white/10">Cross-Platform</span>
+                                    </div>
+
+                                    <div class="pt-1 flex flex-wrap items-center justify-center md:justify-start gap-3">
+                                        <a href="https://github.com/amir-qayyum-khan/qa-skill" target="_blank" rel="noopener noreferrer"
+                                            class="inline-flex items-center gap-1.5 text-xs font-medium px-3.5 py-1.5 rounded-full bg-sky-500/15 hover:bg-sky-500/25 text-sky-300 border border-sky-500/30 transition-colors">
+                                            github.com/amir-qayyum-khan/qa-skill &#8599;
+                                        </a>
+                                        <a href="https://youtu.be/_MHtawuTyDw" target="_blank" rel="noopener noreferrer"
+                                            class="inline-flex items-center gap-1.5 whitespace-nowrap text-xs font-medium px-3.5 py-1.5 rounded-full bg-red-500/15 hover:bg-red-500/25 text-red-300 border border-red-500/30 transition-colors">
+                                            Watch Intro Video &#8599;
+                                        </a>
+                                    </div>
                                 </div>
                             </div>
 
-                            <div class="relative flex-1 space-y-3 min-w-0">
-                                <div class="flex flex-wrap items-center justify-center md:justify-start gap-2.5">
-                                    <h3 class="text-xl font-bold text-white group-hover:text-sky-300 transition-colors">
-                                        QA Agent
-                                    </h3>
-                                    <span class="text-xs font-medium px-2.5 py-0.5 rounded-full bg-white/10 text-gray-200 border border-white/15">
-                                        Claude Code &bull; Open Source
-                                    </span>
+                            <div class="relative mt-6 pt-6 border-t border-white/10">
+                                <div class="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 mb-3">
+                                    <span class="text-xs font-semibold uppercase tracking-wider text-sky-300">Introduction Video</span>
+                                    <a href="https://youtu.be/_MHtawuTyDw" target="_blank" rel="noopener noreferrer"
+                                        class="text-xs text-gray-400 hover:text-white transition-colors whitespace-nowrap">
+                                        youtu.be/_MHtawuTyDw &#8599;
+                                    </a>
                                 </div>
-
-                                <p class="text-sm text-gray-300 leading-relaxed font-light">
-                                    On-demand AI QA for any feature via <span class="font-mono text-sky-300">/qa</span>&mdash;runs lint &amp; security scans, proves bugs with failing unit tests, runs Playwright e2e &amp; k6 load tests, and generates an 8-page offline HTML report.
-                                </p>
-
-                                <div class="flex flex-wrap items-center justify-center md:justify-start gap-2 pt-0.5">
-                                    <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 text-gray-300 border border-white/10">Playwright E2E</span>
-                                    <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 text-gray-300 border border-white/10">k6 Load Tests</span>
-                                    <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 text-gray-300 border border-white/10">Unit-Test Proof</span>
-                                    <span class="text-xs px-2.5 py-1 rounded-md bg-white/5 text-gray-300 border border-white/10">Cross-Platform</span>
-                                </div>
-
-                                <div class="pt-1">
-                                    <span
-                                        class="inline-flex items-center gap-1.5 text-xs font-medium px-3 py-1 rounded-full bg-sky-500/15 text-sky-300 border border-sky-500/30">
-                                        github.com/amir-qayyum-khan/qa-agent &#8599;
-                                    </span>
+                                <div class="aspect-video w-full overflow-hidden rounded-xl border border-white/10 bg-black/60 shadow-lg">
+                                    <iframe class="w-full h-full"
+                                        src="https://www.youtube-nocookie.com/embed/_MHtawuTyDw"
+                                        title="Introduction QA skill"
+                                        loading="lazy"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                        referrerpolicy="strict-origin-when-cross-origin"
+                                        allowfullscreen>
+                                    </iframe>
                                 </div>
                             </div>
-                        </a>
+                        </article>
                     </div>
 
                     <div
