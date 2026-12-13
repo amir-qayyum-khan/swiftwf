@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://site.swiftwf.com/</loc></url>
+  <url><loc>https://site.swiftwf.com/apps/pak-tax-advisor/</loc></url>
+  <url><loc>https://site.swiftwf.com/apps/abc-magic/</loc></url>
+  <url><loc>https://site.swiftwf.com/apps/arithmetic-magic/</loc></url>
+  <url><loc>https://site.swiftwf.com/apps/arabic-magic/</loc></url>
   <url><loc>https://site.swiftwf.com/donate/</loc></url>
   <url><loc>https://site.swiftwf.com/swifttales/</loc></url>
 </urlset>
