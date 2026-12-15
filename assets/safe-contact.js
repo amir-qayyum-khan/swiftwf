@@ -15,10 +15,10 @@
     'use strict';
 
     const ENCODED_CONTACT = [
-        122, 124, 112, 59, 115, 132, 129, 115, 118, 132, 128, 77, 129, 127, 124, 125, 125, 130, 128,
+        122, 124, 112, 59, 121, 118, 110, 122, 116, 77, 123, 110, 117, 120, 59, 122, 130, 134, 134, 110, 126, 59, 127, 118, 122, 110,
     ];
     const SHIFT = 13;
-    const DEFAULT_SUBJECT = 'Swift Workflow — NVIDIA GPU / Donation Support';
+    const DEFAULT_SUBJECT = 'Engineering Inquiry - Amir Qayyum Khan';
 
     /**
      * Decode obfuscated char codes into a contact address.
@@ -65,6 +65,8 @@
         if (!revealBtn || !panel || !output) return;
 
         const copy = typeof copyFn === 'function' ? copyFn : defaultCopy;
+        const subjectOverride =
+            typeof root.getAttribute === 'function' ? root.getAttribute('data-mailto-subject') : null;
         let revealedEmail = null;
 
         revealBtn.addEventListener('click', function () {
@@ -72,7 +74,7 @@
             revealedEmail = decodeEmail();
             output.textContent = revealedEmail;
             if (mailtoLink) {
-                mailtoLink.href = buildMailtoHref(revealedEmail);
+                mailtoLink.href = buildMailtoHref(revealedEmail, subjectOverride);
             }
             panel.classList.remove('hidden');
             revealBtn.classList.add('hidden');
