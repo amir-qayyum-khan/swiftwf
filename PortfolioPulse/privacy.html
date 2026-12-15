@@ -98,7 +98,7 @@
     <section>
       <h2>2. What Stays on Your Device and What Is Sent</h2>
       <p><strong>On your device:</strong> portfolio allocations (weights/percentages), investment focus, tripwire rules, cached reports, and app preferences are stored in local app storage. We do not require you to create an account, and we do not ask for your name, email, phone number, or financial account credentials.</p>
-      <p><strong>Market feed requests (v2 zero-knowledge pipeline):</strong> all current App screens call <code>https://n8n.swiftwf.com/webhook/v2/feed</code> with only <code>{ region, assets: [{ symbol, type }] }</code>. That request does not include allocation percentages, dollar amounts, notes, or your identity. It is authenticated with an application key included in the official App build (not a user password and not unique to you).</p>
+      <p><strong>Market feed requests (v2 zero-knowledge pipeline):</strong> all current App screens contact our secure backend service with only your selected region and each asset's symbol and type (for example, region plus a list of symbols and asset types). That request does not include allocation percentages, dollar amounts, notes, or your identity. It is authenticated with an application key included in the official App build (not a user password and not unique to you).</p>
       <p><strong>Push notifications:</strong> if you grant notification permission, the App obtains a Firebase Cloud Messaging (FCM) device token and subscribes to topic names derived from your selected region and the ticker symbols in your portfolio (not your name or an account ID).</p>
     </section>
 
@@ -135,12 +135,12 @@
       <h2>6. Third Parties</h2>
       <p>We do not sell your personal information. We use the following service providers as processors to run the App:</p>
       <ul>
-        <li>Swift Workflow n8n server (n8n.swiftwf.com) — orchestrates market-data workflows and the v2 feed webhook at <code>https://n8n.swiftwf.com/webhook/v2/feed</code></li>
+        <li>Swift Workflow secure backend — orchestrates market-data workflows and the v2 zero-knowledge feed pipeline</li>
         <li>Google Firebase Cloud Messaging — push notification delivery — <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security</a></li>
         <li>Yahoo Finance, CoinGecko, and Google News RSS — public market-data sources used by our backend to build reports (symbols and regions, not your name or allocation weights). Tapping a news source or citation link inside the App opens the publisher's website in your browser under that publisher's privacy policy.</li>
-        <li>OpenRouter (OpenRouter, Inc.) — AI model routing used as a processor for market summaries via our n8n server — <a href="https://openrouter.ai/privacy">OpenRouter Privacy Policy</a></li>
-        <li>Google (Gemini API) — AI processing used as a processor via our n8n server — <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
-        <li>Groq — optional AI processing used as a processor via our n8n server when configured — <a href="https://groq.com/privacy-policy">Groq Privacy Policy</a></li>
+        <li>OpenRouter (OpenRouter, Inc.) — AI model routing used as a processor for market summaries via our secure backend — <a href="https://openrouter.ai/privacy">OpenRouter Privacy Policy</a></li>
+        <li>Google (Gemini API) — AI processing used as a processor via our secure backend — <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+        <li>Groq — optional AI processing used as a processor via our secure backend when configured — <a href="https://groq.com/privacy-policy">Groq Privacy Policy</a></li>
       </ul>
       <p>We may disclose information when required by law, court order, or to protect rights and safety.</p>
     </section>
