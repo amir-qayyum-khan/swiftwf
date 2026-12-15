@@ -419,71 +419,65 @@
                                 </div>
                             </div>
                             <div class="system-media">
-                                <div class="diagram-frame">
-                                    <svg viewBox="0 0 540 280" fill="none" role="img"
+                                <figure class="diagram-frame">
+                                    <svg viewBox="0 0 600 232" fill="none" role="img"
                                         aria-label="Architecture diagram: OpenAPI Webhook Gateway routes jobs through Redis Queue to n8n Worker Pool backed by PostgreSQL and downstream AI/media services">
-                                        <rect x="16" y="20" width="150" height="68" rx="8" fill="#171f2b"
+                                        <rect x="12" y="14" width="174" height="76" rx="8" fill="#171f2b"
                                             stroke="#2cc5a0" stroke-width="1.5" />
-                                        <text x="91" y="48" text-anchor="middle" fill="#f3f5f8"
-                                            font-family="Schibsted Grotesk, sans-serif" font-size="13"
+                                        <text x="99" y="46" text-anchor="middle" fill="#f3f5f8"
+                                            font-family="Schibsted Grotesk, sans-serif" font-size="16"
                                             font-weight="700">OpenAPI Gateway</text>
-                                        <text x="91" y="68" text-anchor="middle" fill="#b2bdcc"
-                                            font-family="Source Sans 3, sans-serif" font-size="11">Webhook Auth &amp;
-                                            Routes</text>
+                                        <text x="99" y="71" text-anchor="middle" fill="#b2bdcc"
+                                            font-family="Source Sans 3, sans-serif" font-size="15">Webhook Auth</text>
 
-                                        <line x1="166" y1="54" x2="208" y2="54" stroke="#6ee7c8" stroke-width="1.75" />
-                                        <polygon points="208,49 218,54 208,59" fill="#6ee7c8" />
+                                        <line x1="186" y1="52" x2="218" y2="52" stroke="#6ee7c8" stroke-width="1.75" />
+                                        <polygon points="218,47 228,52 218,57" fill="#6ee7c8" />
 
-                                        <rect x="218" y="20" width="128" height="68" rx="8" fill="#171f2b"
+                                        <rect x="228" y="14" width="146" height="76" rx="8" fill="#171f2b"
                                             stroke="#e5a94b" stroke-width="1.5" />
-                                        <text x="282" y="48" text-anchor="middle" fill="#f3f5f8"
-                                            font-family="Schibsted Grotesk, sans-serif" font-size="13"
+                                        <text x="301" y="46" text-anchor="middle" fill="#f3f5f8"
+                                            font-family="Schibsted Grotesk, sans-serif" font-size="16"
                                             font-weight="700">Redis Queue</text>
-                                        <text x="282" y="68" text-anchor="middle" fill="#b2bdcc"
-                                            font-family="Source Sans 3, sans-serif" font-size="11">Async Job Broker</text>
+                                        <text x="301" y="71" text-anchor="middle" fill="#b2bdcc"
+                                            font-family="Source Sans 3, sans-serif" font-size="15">Job Broker</text>
 
-                                        <line x1="346" y1="54" x2="386" y2="54" stroke="#6ee7c8" stroke-width="1.75" />
-                                        <polygon points="386,49 396,54 386,59" fill="#6ee7c8" />
+                                        <line x1="374" y1="52" x2="406" y2="52" stroke="#6ee7c8" stroke-width="1.75" />
+                                        <polygon points="406,47 416,52 406,57" fill="#6ee7c8" />
 
-                                        <rect x="396" y="20" width="128" height="68" rx="8" fill="#171f2b"
+                                        <rect x="416" y="14" width="172" height="76" rx="8" fill="#171f2b"
                                             stroke="#2cc5a0" stroke-width="1.5" />
-                                        <text x="460" y="48" text-anchor="middle" fill="#f3f5f8"
-                                            font-family="Schibsted Grotesk, sans-serif" font-size="13"
+                                        <text x="502" y="46" text-anchor="middle" fill="#f3f5f8"
+                                            font-family="Schibsted Grotesk, sans-serif" font-size="16"
                                             font-weight="700">n8n Workers</text>
-                                        <text x="460" y="68" text-anchor="middle" fill="#b2bdcc"
-                                            font-family="Source Sans 3, sans-serif" font-size="11">Queue-Mode Pool</text>
+                                        <text x="502" y="71" text-anchor="middle" fill="#b2bdcc"
+                                            font-family="Source Sans 3, sans-serif" font-size="15">Queue Pool</text>
 
-                                        <line x1="460" y1="88" x2="460" y2="128" stroke="#6ee7c8" stroke-width="1.5" />
-                                        <polygon points="455,128 460,138 465,128" fill="#6ee7c8" />
+                                        <line x1="502" y1="90" x2="502" y2="134" stroke="#6ee7c8" stroke-width="1.5" />
+                                        <polygon points="497,134 502,144 507,134" fill="#6ee7c8" />
 
-                                        <line x1="282" y1="88" x2="282" y2="128" stroke="#6ee7c8" stroke-width="1.5" />
-                                        <polygon points="277,128 282,138 287,128" fill="#6ee7c8" />
+                                        <line x1="301" y1="90" x2="301" y2="134" stroke="#6ee7c8" stroke-width="1.5" />
+                                        <polygon points="296,134 301,144 306,134" fill="#6ee7c8" />
 
-                                        <rect x="196" y="138" width="160" height="58" rx="8" fill="#121720"
+                                        <rect x="208" y="144" width="186" height="68" rx="8" fill="#121720"
                                             stroke="#33435a" stroke-width="1.5" />
-                                        <text x="276" y="164" text-anchor="middle" fill="#f3f5f8"
-                                            font-family="Schibsted Grotesk, sans-serif" font-size="13"
+                                        <text x="301" y="174" text-anchor="middle" fill="#f3f5f8"
+                                            font-family="Schibsted Grotesk, sans-serif" font-size="16"
                                             font-weight="700">PostgreSQL</text>
-                                        <text x="276" y="182" text-anchor="middle" fill="#b2bdcc"
-                                            font-family="Source Sans 3, sans-serif" font-size="11">State &amp; Execution
-                                            Logs</text>
+                                        <text x="301" y="198" text-anchor="middle" fill="#b2bdcc"
+                                            font-family="Source Sans 3, sans-serif" font-size="15">State &amp; Logs</text>
 
-                                        <rect x="376" y="138" width="148" height="58" rx="8" fill="#121720"
+                                        <rect x="412" y="144" width="176" height="68" rx="8" fill="#121720"
                                             stroke="#33435a" stroke-width="1.5" />
-                                        <text x="450" y="164" text-anchor="middle" fill="#f3f5f8"
-                                            font-family="Schibsted Grotesk, sans-serif" font-size="13"
+                                        <text x="500" y="174" text-anchor="middle" fill="#f3f5f8"
+                                            font-family="Schibsted Grotesk, sans-serif" font-size="16"
                                             font-weight="700">AI &amp; Media APIs</text>
-                                        <text x="450" y="182" text-anchor="middle" fill="#b2bdcc"
-                                            font-family="Source Sans 3, sans-serif" font-size="11">RAG, Voice, Video</text>
-
-                                        <rect x="16" y="218" width="508" height="42" rx="6" fill="#0c0f14"
-                                            stroke="#253041" stroke-width="1.25" />
-                                        <text x="270" y="244" text-anchor="middle" fill="#b2bdcc"
-                                            font-family="Source Sans 3, sans-serif" font-size="12">
-                                            Workloads: Portfolio Tracker · Shorts Factory · Voice-Over Engine · Tax Guide
-                                        </text>
+                                        <text x="500" y="198" text-anchor="middle" fill="#b2bdcc"
+                                            font-family="Source Sans 3, sans-serif" font-size="15">RAG · Voice · Video</text>
                                     </svg>
-                                </div>
+                                    <figcaption class="diagram-caption">
+                                        Workloads: Portfolio Tracker · Shorts Factory · Voice Engine · Tax Guide
+                                    </figcaption>
+                                </figure>
                             </div>
                         </article>
 
