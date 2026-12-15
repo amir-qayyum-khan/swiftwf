@@ -82,9 +82,23 @@ test('homepage features all 6 flagship systems and click-to-play YouTube facades
 
 test('homepage includes career highlights, stack, subviews, and valid local asset/subpage targets', () => {
   const html = readHomepage();
-  for (const careerToken of ['Contour Software', 'Arbisoft', 'Open edX', 'FAST-NU']) {
+  for (const careerToken of [
+    'Contour Software',
+    'Arbisoft',
+    'Open edX',
+    'Khaleef Technologies',
+    'Sr. Software Engineer &amp; Team Lead',
+    'Feb 2014 - Dec 2014',
+    'Confiz Limited',
+    'Jun 2012 - Jan 2014',
+    'Technosoft Solution',
+    'Mar 2011 - May 2012',
+    'FAST-NU',
+  ]) {
     assert.ok(html.includes(careerToken), `Missing career entity: ${careerToken}`);
   }
+  const timelineItems = html.match(/<article class="timeline-item">/g) || [];
+  assert.equal(timelineItems.length, 6, 'Expected 6 separate timeline entries (5 roles + education)');
 
   assert.match(html, /id="portfolio_pulse"[^>]*class="[^"]*page-content/);
   assert.match(html, /id="tos"[^>]*class="[^"]*page-content/);
