@@ -155,3 +155,17 @@ test('all core pages use static portfolio.css without runtime Tailwind CDN or le
     assert.doesNotMatch(html, /text-gradient/i, `${page.rel} must not use gradient text`);
   }
 });
+
+test('cinema.swiftwf.com is showcased in homepage apps grid, JSON-LD, and all 5 subpage cross-links', () => {
+  const home = read('index.html');
+  assert.match(home, /class="app-item"[^>]*href="https:\/\/cinema\.swiftwf\.com\/"/, 'Homepage #apps grid missing Cinema for AI Creators card');
+
+  const homeNodes = getJsonLdNodes(home);
+  const cinemaSite = homeNodes.find((n) => n['@type'] === 'WebSite' && n.url === 'https://cinema.swiftwf.com/');
+  assert.ok(cinemaSite, 'Homepage JSON-LD missing WebSite node for https://cinema.swiftwf.com/');
+
+  for (const page of CORE_PAGES.filter((p) => p.rel !== 'index.html')) {
+    const html = read(page.rel);
+    assert.ok(html.includes('href="https://cinema.swiftwf.com/"'), `${page.rel} missing cross-link to https://cinema.swiftwf.com/`);
+  }
+});
