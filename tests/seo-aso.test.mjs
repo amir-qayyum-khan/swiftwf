@@ -144,3 +144,14 @@ test('sitemap.xml includes lastmod timestamps for all URLs', () => {
     assert.match(u[1], /<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/, `Missing <lastmod> in ${u[0]}`);
   }
 });
+
+test('all core pages use static portfolio.css without runtime Tailwind CDN or legacy galaxy assets', () => {
+  for (const page of CORE_PAGES) {
+    const html = read(page.rel);
+    assert.match(html, /portfolio\.css/, `${page.rel} must load static portfolio.css`);
+    assert.doesNotMatch(html, /cdn\.tailwindcss\.com/i, `${page.rel} must not load runtime Tailwind CDN`);
+    assert.doesNotMatch(html, /assets\/theme\.css/i, `${page.rel} must not load legacy theme.css`);
+    assert.doesNotMatch(html, /assets\/galaxy\.js/i, `${page.rel} must not load legacy galaxy.js`);
+    assert.doesNotMatch(html, /text-gradient/i, `${page.rel} must not use gradient text`);
+  }
+});

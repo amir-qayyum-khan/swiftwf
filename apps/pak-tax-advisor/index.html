@@ -24,10 +24,8 @@
     <link rel="apple-touch-icon" href="../../assets/tax.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../../assets/theme.css">
-    <script src="../../assets/galaxy.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Schibsted+Grotesk:wght@600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/portfolio.css">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -73,63 +71,54 @@
     </script>
 </head>
 
-<body class="text-white">
-    <!-- Galaxy Background -->
-    <div class="galaxy-background" id="galaxy"></div>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <div class="container mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 py-12 md:py-16">
-        <main class="glass-morphism p-8 sm:p-10 rounded-2xl futuristic-border hover-glow">
-            <div class="mb-8 rounded-xl overflow-hidden shadow-lg border border-green-500/30 relative group">
-                <img src="../../assets/tax-assistant-feature-banner-1024x500.webp" alt="Pakistan Salary Tax Calculator Banner"
-                    width="1024" height="500" fetchpriority="high"
-                    class="w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-700">
-                <div class="absolute inset-0 bg-gradient-to-t from-gray-900/80 to-transparent"></div>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand-mark" href="../../">
+                <img class="brand-logo" src="../../assets/logo.png" alt="Swift Workflow Logo" width="36" height="36">
+                <span class="brand-text">
+                    <span class="brand-name">Amir Qayyum Khan</span>
+                    <span class="brand-studio">Swift Workflow</span>
+                </span>
+            </a>
+            <div class="header-actions">
+                <a class="btn btn-sm btn-secondary" href="../../">Back to Home</a>
             </div>
+        </div>
+    </header>
 
-            <header class="mb-8 flex flex-col md:flex-row items-center gap-6">
-                <img src="../../assets/tax.webp" alt="Pakistan Salary Tax Calculator Logo"
-                    width="96" height="96"
-                    class="h-20 w-20 md:h-24 md:w-24 object-cover rounded-2xl drop-shadow-[0_0_15px_rgba(74,222,128,0.5)] float-animation shrink-0">
-                <div class="text-center md:text-left w-full">
-                    <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-gradient">Pakistan Salary Tax Calculator</h1>
-                    <p class="text-cyan-400 mt-2">Take control of your salary and tax planning today.</p>
+    <main id="main-content" class="container subpage-main">
+        <article class="subpage-shell">
+            <figure class="subpage-banner">
+                <img src="../../assets/tax-assistant-feature-banner-1024x500.webp" alt="Pakistan Salary Tax Calculator Banner"
+                    width="1024" height="500" fetchpriority="high">
+            </figure>
 
-                    <div class="mt-6 flex flex-wrap gap-4 justify-center md:justify-start">
-                        <a href="https://play.google.com/store/apps/details?id=com.swiftwf.pak_tax_advisor"
-                            target="_blank" rel="noopener noreferrer"
-                            class="inline-flex items-center justify-center gap-2 w-full sm:w-64 px-6 py-3 bg-gradient-to-r from-green-600 to-green-700 hover:from-green-500 hover:to-green-600 text-white rounded-xl shadow-lg hover:shadow-green-500/30 transition-all duration-300 transform hover:-translate-y-1">
-                            <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24" aria-hidden="true">
-                                <path
-                                    d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.6 3,21.09 3,20.5M16.81,15.12L6.05,21.34L14.54,12.85L16.81,15.12M20.16,10.81C20.5,11.08 20.75,11.5 20.75,12C20.75,12.5 20.5,12.92 20.16,13.19L17.89,14.5L15.39,12L17.89,9.5L20.16,10.81M6.05,2.66L16.81,8.88L14.54,11.15L6.05,2.66Z">
-                                </path>
+            <header class="subpage-hero">
+                <img class="subpage-icon" src="../../assets/tax.webp" alt="Pakistan Salary Tax Calculator Logo"
+                    width="96" height="96">
+                <div class="subpage-hero-copy">
+                    <h1>Pakistan Salary Tax Calculator</h1>
+                    <p class="subpage-tagline">Take control of your salary and tax planning today.</p>
+                    <div class="subpage-actions">
+                        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.swiftwf.pak_tax_advisor"
+                            target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.6 3,21.09 3,20.5M16.81,15.12L6.05,21.34L14.54,12.85L16.81,15.12M20.16,10.81C20.5,11.08 20.75,11.5 20.75,12C20.75,12.5 20.5,12.92 20.16,13.19L17.89,14.5L15.39,12L17.89,9.5L20.16,10.81M6.05,2.66L16.81,8.88L14.54,11.15L6.05,2.66Z"></path>
                             </svg>
-                            <span class="font-semibold">Get it on Google Play</span>
+                            <span>Get it on Google Play</span>
                         </a>
-
-                        <a href="../../"
-                            class="inline-flex items-center justify-center gap-2 w-full sm:w-64 px-6 py-3 bg-white/10 hover:bg-white/20 text-white rounded-xl shadow-lg border border-white/20 transition-all duration-300 transform hover:-translate-y-1">
-                            <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24" aria-hidden="true">
-                                <path d="M20,11V13H8L13.5,18.5L12.08,19.92L4.16,12L12.08,4.08L13.5,5.5L8,11H20Z">
-                                </path>
-                            </svg>
-                            <span class="font-semibold">Back to Home</span>
-                        </a>
+                        <a class="btn btn-secondary" href="../../">Back to Home</a>
                     </div>
                 </div>
             </header>
 
-            <div class="space-y-6 text-gray-300">
-                <section
-                    class="p-4 bg-gradient-to-r from-purple-900/20 to-cyan-900/20 rounded-xl border border-purple-500/20 relative overflow-hidden">
-                    <div class="absolute top-0 right-0 p-4 opacity-10">
-                        <svg width="100" height="100" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                            <path
-                                d="M12,2C6.48,2 2,6.48 2,12C2,17.52 6.48,22 12,22C17.52,22 22,17.52 22,12C22,6.48 17.52,2 12,2M12,20C7.59,20 4,16.41 4,12C4,7.59 7.59,4 12,4C16.41,4 20,7.59 20,12C20,16.41 16.41,20 12,20M13,7H11V13L16.25,16.15L17,14.92L12.5,12.25V7Z">
-                            </path>
-                        </svg>
-                    </div>
-                    <h2 class="text-xl font-semibold text-purple-300 mb-2 relative z-10">Your Pocket Tax Expert</h2>
-                    <p class="relative z-10">
+            <div class="subpage-stack">
+                <section class="subpage-callout">
+                    <h2>Your Pocket Tax Expert</h2>
+                    <p>
                         Stop guessing your take-home pay. <strong>Pakistan Salary Tax Calculator</strong> (formerly
                         Pak Salaried Tax Advisor) turns your salary slip into a clear, actionable strategy. Updated with
                         the latest FY 2026-27 and FY 2025-26 tax slabs, it helps you maximize every legal benefit and
@@ -137,18 +126,18 @@
                     </p>
                 </section>
 
-                <div class="grid gap-4 sm:grid-cols-2">
-                    <section class="p-4 rounded-xl border border-cyan-500/20 bg-cyan-900/10">
-                        <h3 class="text-lg font-semibold text-cyan-300 mb-2">Who it's for</h3>
-                        <ul class="list-disc list-inside space-y-1">
+                <div class="subview-grid">
+                    <section class="subview-block">
+                        <h3>Who it's for</h3>
+                        <ul class="subpage-list">
                             <li>Salaried professionals in Pakistan</li>
                             <li>Finance teams validating payroll impact</li>
                             <li>Consultants prepping quick client snapshots</li>
                         </ul>
                     </section>
-                    <section class="p-4 rounded-xl border border-green-500/20 bg-green-900/10">
-                        <h3 class="text-lg font-semibold text-green-300 mb-2">Instant takeaways</h3>
-                        <ul class="list-disc list-inside space-y-1">
+                    <section class="subview-block">
+                        <h3>Instant takeaways</h3>
+                        <ul class="subpage-list">
                             <li>Personalized deduction checklist</li>
                             <li>House rent vs. company accommodation comparison</li>
                             <li>Loan, Zakat, and donation impact simulations</li>
@@ -156,9 +145,9 @@
                     </section>
                 </div>
 
-                <section>
-                    <h2 class="text-2xl font-semibold text-purple-400 mb-3">How the app works</h2>
-                    <ol class="list-decimal list-inside space-y-2 text-gray-300 ml-4">
+                <section class="subpage-section">
+                    <h2>How the app works</h2>
+                    <ol class="subpage-list">
                         <li>Enter your basic salary package, allowances, and planned investments.</li>
                         <li>Our RAG-powered engine runs real-time scenarios using the newest FBR slabs.</li>
                         <li>Receive an on-device plan explaining potential savings and next actions.</li>
@@ -166,29 +155,20 @@
                     </ol>
                 </section>
 
-                <section>
-                    <h2 class="text-2xl font-semibold text-purple-400 mb-3">Data confidence</h2>
-                    <ul class="list-disc list-inside space-y-2 text-gray-300 ml-4">
-                        <li><strong>Minimal inputs:</strong> Only salary, age, and loan figures needed—no names, emails,
-                            or phone numbers.</li>
-                        <li><strong>Calculator stays on device:</strong> Quick slab estimates run on your phone and are
-                            not sent to our servers.</li>
-                        <li><strong>Paid plans over HTTPS:</strong> After purchase, your figures go over HTTPS to our
-                            server and AI processors to build your plan, and are kept only as long as needed to run
-                            the service.</li>
-                        <li><strong>Google Play billing:</strong> Paid features use Play Store checkout; we never see
-                            your card or banking details.</li>
-                        <li><strong>Policy alignment:</strong> Read the <a href="../../pak-salaried-tax-advisor/privacy-policy.html"
-                                class="text-cyan-400 hover:text-cyan-300 underline">Full privacy policy</a> or review
-                            how to <a href="../../pak-salaried-tax-advisor/delete-data.html"
-                                class="text-cyan-400 hover:text-cyan-300 underline">request data deletion</a>.</li>
+                <section class="subpage-section">
+                    <h2>Data confidence</h2>
+                    <ul class="subpage-list">
+                        <li><strong>Minimal inputs:</strong> Only salary, age, and loan figures needed—no names, emails, or phone numbers.</li>
+                        <li><strong>Calculator stays on device:</strong> Quick slab estimates run on your phone and are not sent to our servers.</li>
+                        <li><strong>Paid plans over HTTPS:</strong> After purchase, your figures go over HTTPS to our server and AI processors to build your plan, and are kept only as long as needed to run the service.</li>
+                        <li><strong>Google Play billing:</strong> Paid features use Play Store checkout; we never see your card or banking details.</li>
+                        <li><strong>Policy alignment:</strong> Read the <a href="../../pak-salaried-tax-advisor/privacy-policy.html">Full privacy policy</a> or review how to <a href="../../pak-salaried-tax-advisor/delete-data.html">request data deletion</a>.</li>
                     </ul>
                 </section>
 
-                <section
-                    class="p-4 bg-gradient-to-r from-red-900/20 to-orange-900/20 rounded-xl border border-red-500/20">
-                    <h2 class="text-xl font-semibold text-red-400 mb-3">Government disclaimer</h2>
-                    <p class="leading-relaxed">
+                <section class="subpage-disclaimer">
+                    <h2>Government disclaimer</h2>
+                    <p>
                         Pakistan Salary Tax Calculator (Pak Salaried Tax Advisor) is an independent, third-party application. It is NOT an official
                         app and is NOT affiliated with, endorsed by, or in any way connected to the Federal Board of
                         Revenue (FBR) Pakistan, the Ministry of Finance, or any other government entity. This app is for
@@ -198,61 +178,53 @@
                     </p>
                 </section>
 
-                <section>
-                    <h2 class="text-2xl font-semibold text-purple-400 mb-3">Featured modules</h2>
-                    <ul class="list-disc list-inside space-y-2 text-gray-300 ml-4">
-                        <li><strong>Tax Planning Wizard:</strong> Personalized deduction roadmap mapped to Sections 60,
-                            61, 63, 63A, and more.</li>
-                        <li><strong>Interactive Savings Calculator:</strong> Simulates old vs. new payroll structures
-                            and FY 2026-27 and FY 2025-26 slabs.</li>
-                        <li><strong>Salary Structure Analyzer:</strong> Compares cash allowances against
-                            company-provided perks for smarter HR negotiations.</li>
-                        <li><strong>Export-ready PDFs:</strong> Clean summaries to attach with your return or share with
-                            employers.</li>
+                <section class="subpage-section">
+                    <h2>Featured modules</h2>
+                    <ul class="subpage-list">
+                        <li><strong>Tax Planning Wizard:</strong> Personalized deduction roadmap mapped to Sections 60, 61, 63, 63A, and more.</li>
+                        <li><strong>Interactive Savings Calculator:</strong> Simulates old vs. new payroll structures and FY 2026-27 and FY 2025-26 slabs.</li>
+                        <li><strong>Salary Structure Analyzer:</strong> Compares cash allowances against company-provided perks for smarter HR negotiations.</li>
+                        <li><strong>Export-ready PDFs:</strong> Clean summaries to attach with your return or share with employers.</li>
                     </ul>
                 </section>
 
-                <section
-                    class="p-4 bg-gradient-to-r from-green-900/20 to-emerald-900/20 rounded-xl border border-green-500/20">
-                    <h2 class="text-xl font-semibold text-green-300 mb-2">Why teams love it</h2>
-                    <ul class="list-disc list-inside space-y-1 text-gray-100 ml-4">
+                <section class="subpage-callout">
+                    <h2>Why teams love it</h2>
+                    <ul class="subpage-list">
                         <li>One-tap scenarios for bonuses, housing, and vehicle policies</li>
                         <li>Readable guidance without tax jargon</li>
                         <li>Guided checklist to stay compliant with Pakistani regulations</li>
                     </ul>
                 </section>
 
-                <section>
-                    <h2 class="text-2xl font-semibold text-purple-400 mb-3">What's new</h2>
-                    <p class="leading-relaxed">
+                <section class="subpage-section">
+                    <h2>What's new</h2>
+                    <p>
                         v1.0 brings the complete wizard, PDF exports, and live RAG computations tailored to the FY
                         2026-27 and FY 2025-26 slabs. Upcoming releases will add goal tracking, reminders, and
                         bilingual support.
                     </p>
                 </section>
 
-                <section
-                    class="p-4 bg-gradient-to-r from-blue-900/20 to-cyan-900/20 rounded-xl border border-cyan-500/20">
-                    <h2 class="text-xl font-semibold text-cyan-300 mb-2">Get in touch</h2>
-                    <p class="text-gray-300"><strong>Email:</strong> <a href="mailto:support@swiftwf.com"
-                            class="text-cyan-400 hover:text-cyan-300 underline">support@swiftwf.com</a></p>
-                    <p class="text-gray-300"><strong>Website:</strong> <a href="https://site.swiftwf.com/"
-                            class="text-cyan-400 hover:text-cyan-300 underline">https://site.swiftwf.com/</a></p>
-                    <p class="text-gray-300"><strong>Address:</strong> Pakistan</p>
+                <section class="subpage-callout">
+                    <h2>Get in touch</h2>
+                    <p><strong>Email:</strong> <a href="mailto:support@swiftwf.com">support@swiftwf.com</a></p>
+                    <p><strong>Website:</strong> <a href="https://site.swiftwf.com/">https://site.swiftwf.com/</a></p>
+                    <p><strong>Address:</strong> Pakistan</p>
                 </section>
 
-                <nav aria-label="More Swift Workflow apps" class="p-4 rounded-xl border border-white/10 bg-white/5">
-                    <h2 class="text-lg font-semibold text-gray-200 mb-3">More from Swift Workflow</h2>
-                    <div class="flex flex-wrap gap-3 text-sm">
-                        <a href="../abc-magic/" class="px-3 py-1.5 rounded-full bg-white/5 hover:bg-white/10 text-cyan-300 border border-white/10">ABC Magic: Kids Spelling</a>
-                        <a href="../arithmetic-magic/" class="px-3 py-1.5 rounded-full bg-white/5 hover:bg-white/10 text-cyan-300 border border-white/10">Arithmetic Magic: Learn Math</a>
-                        <a href="../arabic-magic/" class="px-3 py-1.5 rounded-full bg-white/5 hover:bg-white/10 text-cyan-300 border border-white/10">Arabic Magic: Learn Arabic</a>
-                        <a href="../../swifttales/" class="px-3 py-1.5 rounded-full bg-white/5 hover:bg-white/10 text-cyan-300 border border-white/10">SwiftTales Studio</a>
+                <nav aria-label="More Swift Workflow apps" class="subpage-crosslinks">
+                    <h2>More from Swift Workflow</h2>
+                    <div class="subpage-pill-row">
+                        <a class="subpage-pill" href="../abc-magic/">ABC Magic: Kids Spelling</a>
+                        <a class="subpage-pill" href="../arithmetic-magic/">Arithmetic Magic: Learn Math</a>
+                        <a class="subpage-pill" href="../arabic-magic/">Arabic Magic: Learn Arabic</a>
+                        <a class="subpage-pill" href="../../swifttales/">SwiftTales Studio</a>
                     </div>
                 </nav>
             </div>
-        </main>
-    </div>
+        </article>
+    </main>
 </body>
 
 </html>

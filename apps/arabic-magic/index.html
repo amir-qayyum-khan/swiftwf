@@ -24,10 +24,8 @@
     <link rel="apple-touch-icon" href="../../assets/arabic-icon-512.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../../assets/theme.css">
-    <script src="../../assets/galaxy.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Schibsted+Grotesk:wght@600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/portfolio.css">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -73,97 +71,91 @@
     </script>
 </head>
 
-<body class="text-white">
-    <!-- Galaxy Background -->
-    <div class="galaxy-background" id="galaxy"></div>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <div class="container mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 py-12 md:py-16">
-        <main class="glass-morphism p-8 sm:p-10 rounded-2xl futuristic-border hover-glow">
-            <div class="mb-8 rounded-xl overflow-hidden shadow-lg border border-emerald-500/30 relative group">
-                <img src="../../assets/arabic-eature-graphic-1024x500.webp" alt="Arabic Magic: Learn Arabic Banner"
-                    width="1024" height="500" fetchpriority="high"
-                    class="w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-700">
-                <div class="absolute inset-0 bg-gradient-to-t from-gray-900/80 to-transparent"></div>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand-mark" href="../../">
+                <img class="brand-logo" src="../../assets/logo.png" alt="Swift Workflow Logo" width="36" height="36">
+                <span class="brand-text">
+                    <span class="brand-name">Amir Qayyum Khan</span>
+                    <span class="brand-studio">Swift Workflow</span>
+                </span>
+            </a>
+            <div class="header-actions">
+                <a class="btn btn-sm btn-secondary" href="../../">Back to Home</a>
             </div>
+        </div>
+    </header>
 
-            <header class="mb-8 flex flex-col md:flex-row items-center gap-6">
-                <img src="../../assets/arabic-icon-512.webp" alt="Arabic Magic: Learn Arabic Logo"
-                    width="96" height="96"
-                    class="h-20 w-20 md:h-24 md:w-24 object-cover rounded-2xl drop-shadow-[0_0_15px_rgba(16,185,129,0.5)] float-animation shrink-0">
-                <div class="text-center md:text-left w-full">
-                    <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-gradient">Arabic Magic: Learn Arabic</h1>
-                    <p class="text-cyan-400 mt-2">Master Arabic Vocabulary with Ease</p>
+    <main id="main-content" class="container subpage-main">
+        <article class="subpage-shell">
+            <figure class="subpage-banner">
+                <img src="../../assets/arabic-eature-graphic-1024x500.webp" alt="Arabic Magic: Learn Arabic Banner"
+                    width="1024" height="500" fetchpriority="high">
+            </figure>
 
-                    <div class="mt-6 flex flex-wrap gap-4 justify-center md:justify-start">
-                        <a href="https://play.google.com/store/apps/details?id=com.swiftwf.arabic_learing"
-                            target="_blank" rel="noopener noreferrer"
-                            class="inline-flex items-center justify-center gap-2 w-full sm:w-64 px-6 py-3 bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white rounded-xl shadow-lg hover:shadow-emerald-500/30 transition-all duration-300 transform hover:-translate-y-1">
-                            <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24" aria-hidden="true">
-                                <path
-                                    d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.6 3,21.09 3,20.5M16.81,15.12L6.05,21.34L14.54,12.85L16.81,15.12M20.16,10.81C20.5,11.08 20.75,11.5 20.75,12C20.75,12.5 20.5,12.92 20.16,13.19L17.89,14.5L15.39,12L17.89,9.5L20.16,10.81M6.05,2.66L16.81,8.88L14.54,11.15L6.05,2.66Z">
-                                </path>
+            <header class="subpage-hero">
+                <img class="subpage-icon" src="../../assets/arabic-icon-512.webp" alt="Arabic Magic: Learn Arabic Logo"
+                    width="96" height="96">
+                <div class="subpage-hero-copy">
+                    <h1>Arabic Magic: Learn Arabic</h1>
+                    <p class="subpage-tagline">Master Arabic Vocabulary with Ease</p>
+                    <div class="subpage-actions">
+                        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.swiftwf.arabic_learing"
+                            target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.6 3,21.09 3,20.5M16.81,15.12L6.05,21.34L14.54,12.85L16.81,15.12M20.16,10.81C20.5,11.08 20.75,11.5 20.75,12C20.75,12.5 20.5,12.92 20.16,13.19L17.89,14.5L15.39,12L17.89,9.5L20.16,10.81M6.05,2.66L16.81,8.88L14.54,11.15L6.05,2.66Z"></path>
                             </svg>
-                            <span class="font-semibold">Get it on Google Play</span>
+                            <span>Get it on Google Play</span>
                         </a>
-
-                        <a href="../../"
-                            class="inline-flex items-center justify-center gap-2 w-full sm:w-64 px-6 py-3 bg-white/10 hover:bg-white/20 text-white rounded-xl shadow-lg border border-white/20 transition-all duration-300 transform hover:-translate-y-1">
-                            <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24" aria-hidden="true">
-                                <path d="M20,11V13H8L13.5,18.5L12.08,19.92L4.16,12L12.08,4.08L13.5,5.5L8,11H20Z">
-                                </path>
-                            </svg>
-                            <span class="font-semibold">Back to Home</span>
-                        </a>
+                        <a class="btn btn-secondary" href="../../">Back to Home</a>
                     </div>
                 </div>
             </header>
 
-            <div class="space-y-6 text-gray-300">
-                <section
-                    class="p-4 bg-gradient-to-r from-emerald-900/20 via-teal-900/20 to-cyan-900/20 rounded-xl border border-emerald-500/20 relative overflow-hidden">
-                    <div class="absolute top-0 right-0 p-4 opacity-10">
-                        <span class="text-6xl">🌙</span>
-                    </div>
-                    <h2 class="text-xl font-semibold text-emerald-300 mb-3 relative z-10">Your Arabic Learning Companion</h2>
-                    <p class="leading-relaxed relative z-10">
+            <div class="subpage-stack">
+                <section class="subpage-callout">
+                    <h2>Your Arabic Learning Companion</h2>
+                    <p>
                         <strong>Arabic Magic: Learn Arabic</strong> is designed for learners of all ages to explore
                         Arabic vocabulary safely. Learn day-to-day Arabic words, hear accurate pronunciation, and
                         practice with interactive exercises—all with a custom Arabic keyboard for seamless typing.
                     </p>
                 </section>
 
-                <div class="grid gap-4 sm:grid-cols-2">
-                    <section class="p-4 rounded-xl border border-teal-500/20 bg-teal-900/10">
-                        <h3 class="text-lg font-semibold text-teal-300 mb-2">📚 Learn Tab</h3>
+                <div class="subview-grid">
+                    <section class="subview-block">
+                        <h3>Learn Tab</h3>
                         <p>
                             Discover one Arabic word at a time, hear it pronounced slowly, and practice spelling with
                             our custom Arabic keyboard.
                         </p>
                     </section>
-                    <section class="p-4 rounded-xl border border-cyan-500/20 bg-cyan-900/10">
-                        <h3 class="text-lg font-semibold text-cyan-300 mb-2">✏️ Exercise Tab</h3>
+                    <section class="subview-block">
+                        <h3>Exercise Tab</h3>
                         <p>
                             Choose themed groups—animals, body parts, calendar months, and more—to reinforce your Arabic
                             vocabulary through interactive practice.
                         </p>
                     </section>
-                </div>
-
-                <div class="grid gap-4 sm:grid-cols-2">
-                    <section class="p-4 rounded-xl border border-green-500/20 bg-green-900/10">
-                        <h3 class="text-lg font-semibold text-green-300 mb-2">🔤 Bilingual Definitions</h3>
+                    <section class="subview-block">
+                        <h3>Bilingual Definitions</h3>
                         <p>See word meanings in both English and Arabic for better understanding and context.</p>
                     </section>
-                    <section class="p-4 rounded-xl border border-yellow-500/20 bg-yellow-900/10">
-                        <h3 class="text-lg font-semibold text-yellow-200 mb-2">⚙️ Settings Tab</h3>
-                        <p>Reset progress, customize voice settings, and manage your learning preferences—all from one
-                            screen.</p>
+                    <section class="subview-block">
+                        <h3>Settings Tab</h3>
+                        <p>
+                            Reset progress, customize voice settings, and manage your learning preferences—all from one
+                            screen.
+                        </p>
                     </section>
                 </div>
 
-                <section>
-                    <h2 class="text-2xl font-semibold text-purple-400 mb-3">What You'll Learn</h2>
-                    <ul class="list-disc list-inside space-y-2 text-gray-300 ml-4">
+                <section class="subpage-section">
+                    <h2>What You'll Learn</h2>
+                    <ul class="subpage-list">
                         <li>Day-to-day Arabic vocabulary with accurate pronunciation</li>
                         <li>Animal names in Arabic through fun exercises</li>
                         <li>Body parts and their Arabic names</li>
@@ -172,51 +164,42 @@
                     </ul>
                 </section>
 
-                <section
-                    class="p-4 bg-gradient-to-r from-blue-900/20 to-indigo-900/20 rounded-xl border border-blue-500/20">
-                    <h2 class="text-xl font-semibold text-blue-300 mb-2">Free to Use</h2>
-                    <p class="leading-relaxed">Free to use, with no ads, no in-app purchases and no subscriptions.</p>
+                <section class="subpage-callout">
+                    <h2>Free to Use</h2>
+                    <p>Free to use, with no ads, no in-app purchases and no subscriptions.</p>
                 </section>
 
-                <section>
-                    <h2 class="text-2xl font-semibold text-purple-400 mb-3">Privacy at the Core</h2>
-                    <ul class="list-disc list-inside space-y-2 text-gray-300 ml-4">
-                        <li><strong>No accounts or identifiers:</strong> We never request names, photos, emails, or
-                            birthdates.</li>
-                        <li><strong>No sensitive data:</strong> The app does not ask for or collect any sensitive
-                            personal information.</li>
-                        <li><strong>On-device only:</strong> All your progress and settings live in local storage on
-                            your device.</li>
-                        <li><strong>Your control:</strong> You can delete all data from the app's settings screen or
-                            from your device's application settings at any time.</li>
+                <section class="subpage-section">
+                    <h2>Privacy at the Core</h2>
+                    <ul class="subpage-list">
+                        <li><strong>No accounts or identifiers:</strong> We never request names, photos, emails, or birthdates.</li>
+                        <li><strong>No sensitive data:</strong> The app does not ask for or collect any sensitive personal information.</li>
+                        <li><strong>On-device only:</strong> All your progress and settings live in local storage on your device.</li>
+                        <li><strong>Your control:</strong> You can delete all data from the app's settings screen or from your device's application settings at any time.</li>
                     </ul>
-                    <p class="mt-3">
-                        Read the <a href="../../arabic_magic/"
-                            class="text-cyan-400 hover:text-cyan-300 underline">Arabic Magic Privacy Policy</a>.
+                    <p style="margin-top: 0.9rem;">
+                        Read the <a href="../../arabic_magic/">Arabic Magic Privacy Policy</a>.
                     </p>
                 </section>
 
-                <section
-                    class="p-4 bg-gradient-to-r from-green-900/20 to-emerald-900/20 rounded-xl border border-green-500/20">
-                    <h2 class="text-xl font-semibold text-green-300 mb-2">Need Help?</h2>
-                    <p>If you have questions about Arabic Magic: Learn Arabic, vocabulary content, or data management,
-                        reach us any time:</p>
-                    <p class="text-gray-200 mt-2"><strong>Email:</strong> <a href="mailto:support@swiftwf.com"
-                            class="text-cyan-400 hover:text-cyan-300 underline">support@swiftwf.com</a></p>
+                <section class="subpage-callout">
+                    <h2>Need Help?</h2>
+                    <p>If you have questions about Arabic Magic: Learn Arabic, vocabulary content, or data management, reach us any time:</p>
+                    <p><strong>Email:</strong> <a href="mailto:support@swiftwf.com">support@swiftwf.com</a></p>
                 </section>
 
-                <nav aria-label="More Swift Workflow apps" class="p-4 rounded-xl border border-white/10 bg-white/5">
-                    <h2 class="text-lg font-semibold text-gray-200 mb-3">More from Swift Workflow</h2>
-                    <div class="flex flex-wrap gap-3 text-sm">
-                        <a href="../pak-tax-advisor/" class="px-3 py-1.5 rounded-full bg-white/5 hover:bg-white/10 text-cyan-300 border border-white/10">Pakistan Salary Tax Calculator</a>
-                        <a href="../abc-magic/" class="px-3 py-1.5 rounded-full bg-white/5 hover:bg-white/10 text-cyan-300 border border-white/10">ABC Magic: Kids Spelling</a>
-                        <a href="../arithmetic-magic/" class="px-3 py-1.5 rounded-full bg-white/5 hover:bg-white/10 text-cyan-300 border border-white/10">Arithmetic Magic: Learn Math</a>
-                        <a href="../../swifttales/" class="px-3 py-1.5 rounded-full bg-white/5 hover:bg-white/10 text-cyan-300 border border-white/10">SwiftTales Studio</a>
+                <nav aria-label="More Swift Workflow apps" class="subpage-crosslinks">
+                    <h2>More from Swift Workflow</h2>
+                    <div class="subpage-pill-row">
+                        <a class="subpage-pill" href="../pak-tax-advisor/">Pakistan Salary Tax Calculator</a>
+                        <a class="subpage-pill" href="../abc-magic/">ABC Magic: Kids Spelling</a>
+                        <a class="subpage-pill" href="../arithmetic-magic/">Arithmetic Magic: Learn Math</a>
+                        <a class="subpage-pill" href="../../swifttales/">SwiftTales Studio</a>
                     </div>
                 </nav>
             </div>
-        </main>
-    </div>
+        </article>
+    </main>
 </body>
 
 </html>
