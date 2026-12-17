@@ -55,12 +55,15 @@ test('homepage includes personal LinkedIn, GitHub, and valid Person + Organizati
   assert.equal(apps.length, 4);
 });
 
-test('homepage features all 6 flagship systems and click-to-play YouTube facades without eager iframes', () => {
+test('homepage features all 7 flagship systems and click-to-play YouTube facades without eager iframes', () => {
   const html = readHomepage();
   for (const snippet of [
     'https://github.com/amir-qayyum-khan/qa-skill',
     'https://github.com/amir-qayyum-khan/cinema-skill',
     'https://cinema.swiftwf.com/',
+    'https://github.com/amir-qayyum-khan/coding-mentor',
+    'https://www.agensi.io/skills/coding-mentor',
+    'https://youtu.be/GCc3upcIm6M',
     'apps/pak-tax-advisor/',
     'Income Tax Ordinance',
     'RAG',
@@ -75,7 +78,7 @@ test('homepage features all 6 flagship systems and click-to-play YouTube facades
   }
 
   assert.doesNotMatch(html, /<iframe/i, 'Homepage static HTML should use click-to-play facades instead of eager iframes');
-  for (const id of ['_MHtawuTyDw', 'pB-3bgPdO_0', 'qa8FPR0T5gs']) {
+  for (const id of ['_MHtawuTyDw', 'pB-3bgPdO_0', 'GCc3upcIm6M', 'qa8FPR0T5gs']) {
     assert.ok(html.includes(`data-youtube-id="${id}"`), `Missing YouTube facade for ${id}`);
   }
 });
