@@ -81,6 +81,11 @@ test('homepage features all 7 flagship systems and click-to-play YouTube facades
   for (const id of ['_MHtawuTyDw', 'pB-3bgPdO_0', 'GCc3upcIm6M', 'qa8FPR0T5gs']) {
     assert.ok(html.includes(`data-youtube-id="${id}"`), `Missing YouTube facade for ${id}`);
   }
+  assert.match(
+    html,
+    /class="app-item"[^>]*href="https:\/\/www\.agensi\.io\/skills\/coding-mentor"/,
+    'Homepage #apps grid missing Coding Mentor Skill card'
+  );
 });
 
 test('homepage includes career highlights, stack, subviews, and valid local asset/subpage targets', () => {
