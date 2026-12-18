@@ -83,6 +83,16 @@ test('homepage features all 7 flagship systems and click-to-play YouTube facades
   }
   assert.match(
     html,
+    /<nav class="site-nav"[^>]*>[\s\S]*?href="ai-video\/"[\s\S]*?<\/nav>/,
+    'Homepage primary nav missing AI Video link'
+  );
+  assert.match(
+    html,
+    /class="app-item"[^>]*href="ai-video\/"/,
+    'Homepage #apps grid missing AI Video & Cinema Skills card'
+  );
+  assert.match(
+    html,
     /class="app-item"[^>]*href="https:\/\/www\.agensi\.io\/skills\/coding-mentor"/,
     'Homepage #apps grid missing Coding Mentor Skill card'
   );
@@ -129,6 +139,7 @@ test('homepage includes career highlights, stack, subviews, and valid local asse
     'apps/arithmetic-magic/',
     'apps/arabic-magic/',
     'swifttales/',
+    'ai-video/',
     'swifttales/privacy/',
     'swifttales/terms/',
     'tos/index.html',

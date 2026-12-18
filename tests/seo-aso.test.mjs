@@ -39,6 +39,11 @@ const CORE_PAGES = [
     expectedOgImage: 'https://site.swiftwf.com/assets/og-image.png',
     isApp: false,
   },
+  {
+    rel: 'ai-video/index.html',
+    expectedOgImage: 'https://site.swiftwf.com/assets/og-image.png',
+    isApp: false,
+  },
 ];
 
 function read(rel) {
@@ -139,7 +144,8 @@ test('swifttales page includes Organization and BreadcrumbList JSON-LD', () => {
 test('sitemap.xml includes lastmod timestamps for all URLs', () => {
   const xml = read('sitemap.xml');
   const urls = [...xml.matchAll(/<url>([\s\S]*?)<\/url>/g)];
-  assert.equal(urls.length, 6);
+  assert.equal(urls.length, 7);
+  assert.ok(xml.includes('https://site.swiftwf.com/ai-video/'), 'sitemap.xml missing ai-video URL');
   for (const u of urls) {
     assert.match(u[1], /<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/, `Missing <lastmod> in ${u[0]}`);
   }
@@ -156,7 +162,7 @@ test('all core pages use static portfolio.css without runtime Tailwind CDN or le
   }
 });
 
-test('cinema.swiftwf.com is showcased in homepage apps grid, JSON-LD, and all 5 subpage cross-links', () => {
+test('cinema.swiftwf.com is showcased in homepage apps grid, JSON-LD, and all subpage cross-links', () => {
   const home = read('index.html');
   assert.match(home, /class="app-item"[^>]*href="https:\/\/cinema\.swiftwf\.com\/"/, 'Homepage #apps grid missing Cinema for AI Creators card');
 
